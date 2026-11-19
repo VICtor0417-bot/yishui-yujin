@@ -4,6 +4,9 @@ signal resolved(kind: String)
 signal swung(heavy: bool)
 @export var enemy: bool = false
 @export var charge_threshold: float = 0.28
+@export var jump_speed: float = 780.0
+@export var rise_gravity: float = 1650.0
+@export var fall_gravity: float = 2350.0
 var charge_time: float = 0.0
 var charging: bool = false
 var queued_attack: AttackData
@@ -92,6 +95,8 @@ func _input(event: InputEvent) -> void:
   charging=false
   queued_attack=null
  if event.is_action_pressed("jump"): jump_buffer=.12
+ if event.is_action_released("jump") and velocity.y < -300:
+  velocity.y=-300
  if event.is_action_pressed("dodge"): dodge_buffer=.12
 func reset_inputs() -> void:
  charging=false
@@ -208,7 +213,7 @@ func _physics_process(dt: float) -> void:
  else: player_step(dt)
  velocity.x += knockback
  knockback=move_toward(knockback,0,1800*dt)
- velocity.y += 1500 * dt
+ velocity.y += (rise_gravity if velocity.y<0 else fall_gravity) * dt
  move_and_slide()
  position.x = clampf(position.x, 90, 1190)
  update_visual(dt)
@@ -252,7 +257,7 @@ func player_step(_dt: float) -> void:
   velocity.x=axis*(150 if charging else 330)
  moved+=absf(velocity.x)*_dt
  if jump_buffer>0 and coyote>0:
-  velocity.y=-580
+  velocity.y=-jump_speed
   jump_buffer=0
   coyote=0
   jumped=true

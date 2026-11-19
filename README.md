@@ -7,3 +7,5 @@ Godot 4.7.2 打开 project.godot，F5。
 
 第二轮调校：轻击释放前摇35ms，重击80ms；轻击顿帧35ms、重击85ms。连击缓冲240ms，收招允许移动；攻击前冲保持至少82像素间距。挥空有独立挥刀声。保留6/12像素震屏。
 参考：https://www.gamedeveloper.com/design/5-tips-to-make-your-game-animations-better ，https://github.com/CodingQuests/godot-hitbox-hurtbox 。实现为本项目原创调校。
+
+跳跃：按住Space实测约178像素，短按约83像素（5个物理帧后松开），下落加速。保留起跳缓冲与离地宽容窗口。
