@@ -9,6 +9,8 @@ signal swung(heavy: bool)
 @export var fall_gravity: float = 2350.0
 var charge_time: float = 0.0
 var charging: bool = false
+var pending_strikes: Array[AttackData] = []
+var light_step: int = 0
 var queued_attack: AttackData
 var buffer_left: float = 0.0
 var jump_buffer: float = 0.0
@@ -88,17 +90,22 @@ func _input(event: InputEvent) -> void:
   if state!="Attack": update_visual(0.0)
  if event.is_action_released("strike") and charging:
   charging=false
-  queued_attack=preload("res://resources/Heavy.tres") if charge_time>=charge_threshold else preload("res://resources/Light.tres")
-  buffer_left=.24
+  var request: AttackData=preload("res://resources/Heavy.tres") if charge_time>=charge_threshold else preload("res://resources/Light.tres")
+  if queued_attack==null: queued_attack=request
+  elif pending_strikes.size()<1: pending_strikes.append(request)
+  buffer_left=.55
  if event.is_action_pressed("guard"):
   guard_age=0
   charging=false
   queued_attack=null
+  pending_strikes.clear()
  if event.is_action_pressed("jump"): jump_buffer=.12
  if event.is_action_released("jump") and velocity.y < -300:
   velocity.y=-300
  if event.is_action_pressed("dodge"): dodge_buffer=.12
 func reset_inputs() -> void:
+ pending_strikes.clear()
+ light_step=0
  charging=false
  charge_time=0
  queued_attack=null
@@ -108,7 +115,14 @@ func reset_inputs() -> void:
  guard_age=99
 func start_attack(data: AttackData) -> void:
  if state in ["Attack", "Stagger", "Hurt", "Defeated", "Dodge"]: return
- if combo_gap>.65: swing_index=0
+ if combo_gap>.45:
+  swing_index=0
+  light_step=0
+ if not enemy and data==preload("res://resources/Light.tres"):
+  light_step=light_step%3+1
+  if light_step==2: data=preload("res://resources/Light2.tres")
+  elif light_step==3: data=preload("res://resources/Light3.tres")
+ elif not enemy: light_step=0
  swing_index+=1
  combo_gap=0
  swing_sound_played=false
@@ -120,6 +134,11 @@ func start_attack(data: AttackData) -> void:
  # Aim within nearby engagement range; distant targets do not flip the player.
  if enemy or absf(target.position.x-position.x)<220:
   facing=1.0 if target.position.x>=position.x else -1.0
+func consume_strike() -> AttackData:
+ var next: AttackData=queued_attack
+ queued_attack=pending_strikes.pop_front() if not pending_strikes.is_empty() else null
+ buffer_left=.55 if queued_attack!=null else 0.0
+ return next
 func _physics_process(dt: float) -> void:
  if not enabled:
   reset_inputs()
@@ -133,6 +152,9 @@ func _physics_process(dt: float) -> void:
  guard_age+=dt
  if charging: charge_time+=dt
  buffer_left=maxf(0,buffer_left-dt)
+ if buffer_left<=0:
+  queued_attack=null
+  pending_strikes.clear()
  jump_buffer=maxf(0,jump_buffer-dt)
  dodge_buffer=maxf(0,dodge_buffer-dt)
  flash_left=maxf(0,flash_left-dt)
@@ -150,15 +172,17 @@ func _physics_process(dt: float) -> void:
    cooldown=.43
    charging=false
    queued_attack=null
+   pending_strikes.clear()
+   light_step=0
    buffer_left=0
   elif state=="Attack" and timer>=active_end+attack.guard_after and Input.is_action_pressed("guard"):
    state="Guard"
    queued_attack=null
+   pending_strikes.clear()
+   light_step=0
    buffer_left=0
   elif state=="Attack" and timer>=active_end+attack.combo_after and buffer_left>0 and queued_attack!=null:
-   var next: AttackData=queued_attack
-   queued_attack=null
-   buffer_left=0
+   var next: AttackData=consume_strike()
    state="Recovery"
    start_attack(next)
  invincible = maxf(0, invincible-dt)
@@ -205,7 +229,7 @@ func _physics_process(dt: float) -> void:
   if timer >= attack.windup + attack.active + attack.recovery:
    state = "Recovery"
    timer = 0
-   if enemy: cooldown = .6
+   if enemy: cooldown = .32
    if combo_left > 0:
     combo_left -= 1
     start_attack(preload("res://resources/Combo.tres"))
@@ -224,7 +248,9 @@ func update_visual(dt: float) -> void:
  var anim: String="idle"
  if absf(velocity.x)>1: anim="run"
  if not is_on_floor(): anim="jump" if velocity.y<0 else "fall"
- if state=="Attack": anim=("attack" if swing_index%2==1 else "attack2") if attack.damage<15 else "skill"
+ if state=="Attack":
+  if not enemy and light_step>0: anim=["attack","attack2","skill"][light_step-1]
+  else: anim=("attack" if swing_index%2==1 else "attack2") if attack.damage<15 else "skill"
  if state in ["Hurt","Stagger"]: anim="hurt"
  if state=="Guard" or (charging and state!="Attack"): anim="attack"
  if sprite.animation!=anim:
@@ -262,9 +288,7 @@ func player_step(_dt: float) -> void:
   coyote=0
   jumped=true
  if stage>=1 and buffer_left>0 and queued_attack!=null and state!="Guard":
-  var next: AttackData=queued_attack
-  queued_attack=null
-  buffer_left=0
+  var next: AttackData=consume_strike()
   start_attack(next)
 func ai_step() -> void:
  facing=signf(target.position.x-position.x)
@@ -272,11 +296,11 @@ func ai_step() -> void:
   state="Guard" if stage==1 else "Idle"
   return
  if cooldown>0:
-  state="Guard" if cooldown<.30 else "Recovery"
+  state="Guard" if cooldown<.22 else "Recovery"
   return
  if absf(target.position.x-position.x)>125:
   state="Approach"
-  velocity.x=facing*135
+  velocity.x=facing*200
  elif cooldown<=0:
   ai_cycle+=1
   var data: AttackData = preload("res://resources/Slash.tres")
@@ -284,7 +308,7 @@ func ai_step() -> void:
    if ai_cycle%3==1: data=preload("res://resources/Thrust.tres")
    if ai_cycle%3==2:
     data=preload("res://resources/Combo.tres")
-    combo_left=1
+    combo_left=2
   start_attack(data)
 func receive(source: Fighter, data: AttackData) -> void:
  if invincible>0 or state in ["Defeated","Stagger"]: return
@@ -315,6 +339,8 @@ func receive(source: Fighter, data: AttackData) -> void:
  knockback=source.facing*data.knockback_force
  charging=false
  queued_attack=null
+ pending_strikes.clear()
+ light_step=0
  buffer_left=0
  update_visual(0.0)
  if enemy:

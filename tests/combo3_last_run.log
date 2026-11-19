@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS three fast clicks produce three attack stages
+PASS second hit cancels first recovery early
+PASS three distinct attacks hit exactly once each
+PASS no fourth phantom attack
+PASS combo restarts after idle gap
+PASS heavy stays separate
+PASS faster enemy thrust
+RESULT failures=0
