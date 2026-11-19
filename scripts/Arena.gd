@@ -1,4 +1,5 @@
 extends Node2D
+static var dummy_mode: bool = false
 var player: Fighter
 var enemy: Fighter
 var hud: Label
@@ -18,7 +19,7 @@ func _ready() -> void:
  var font := SystemFont.new()
  font.font_names=PackedStringArray(["Microsoft YaHei"])
  ThemeDB.fallback_font=font
- var bindings := {"left":KEY_A,"right":KEY_D,"jump":KEY_SPACE,"dodge":KEY_SHIFT,"interact":KEY_E,"pause":KEY_ESCAPE,"restart":KEY_R}
+ var bindings := {"left":KEY_A,"right":KEY_D,"jump":KEY_SPACE,"dodge":KEY_SHIFT,"interact":KEY_E,"pause":KEY_ESCAPE,"restart":KEY_R,"toggle_dummy":KEY_F2}
  for action in bindings:
   if not InputMap.has_action(action): InputMap.add_action(action)
   InputMap.action_erase_events(action)
@@ -40,7 +41,8 @@ func _ready() -> void:
  ground.add_child(cs)
  add_child(ground)
  player=preload("res://scenes/Player.tscn").instantiate()
- enemy=preload("res://scenes/TrainingDummy.tscn").instantiate()
+ if dummy_mode: enemy=preload("res://scenes/TrainingDummy.tscn").instantiate()
+ else: enemy=preload("res://scenes/QinWuyang.tscn").instantiate()
  player.position=Vector2(450,580)
  enemy.position=Vector2(800,580)
  add_child(player)
@@ -51,6 +53,7 @@ func _ready() -> void:
   fighter.enabled=true
   fighter.stage=4
  enemy.facing=-1
+ enemy.cooldown=1.0
  player.resolved.connect(feedback.bind(false))
  enemy.resolved.connect(feedback.bind(true))
  camera=Camera2D.new()
@@ -67,7 +70,7 @@ func _ready() -> void:
  message.add_theme_font_size_override("font_size",22)
  layer.add_child(message)
  sound=AudioStreamPlayer.new()
- sound.stream=preload("res://assets/wood_hit.wav")
+ sound.stream=preload("res://assets/wood_hit.wav") if dummy_mode else preload("res://assets/clash.wav")
  add_child(sound)
  swing_sound=AudioStreamPlayer.new()
  swing_sound.stream=preload("res://assets/swing.wav")
@@ -95,17 +98,30 @@ func feedback(kind: String, from_enemy: bool) -> void:
   for i in range(24 if kind=="parry" else (18 if impact_heavy else 9)):
    sparks.append({"p":impact_origin,"v":Vector2(struck.last_hit_direction*randf_range(80,420),randf_range(-230,120)),"t":.24})
 func _process(dt: float) -> void:
- if Input.is_action_just_pressed("restart"): get_tree().reload_current_scene()
+ if Input.is_action_just_pressed("restart"):
+  get_tree().reload_current_scene()
+  return
+ if Input.is_action_just_pressed("toggle_dummy"):
+  dummy_mode=not dummy_mode
+  get_tree().reload_current_scene()
+  return
  if Input.is_action_just_pressed("pause") and not combat_over:
   paused=not paused
   player.enabled=not paused
   enemy.enabled=not paused
+ if not dummy_mode and not paused and not combat_over and enemy.state=="Stagger" and Input.is_action_just_pressed("interact") and player.position.distance_to(enemy.position)<180:
+  combat_over=true
+  enemy.state="Defeated"
+  player.enabled=false
+  enemy.enabled=false
+  message.text="秦舞阳认输 · R 再战 / F2 木桩练习"
  shake=move_toward(shake,0,52*dt)
  camera_kick=move_toward(camera_kick,0,65*dt)
  camera.offset=Vector2(camera_kick+sin(Time.get_ticks_msec()*.12)*shake,cos(Time.get_ticks_msec()*.17)*shake*.45)
  impact=maxf(0,impact-dt)
- hud.text="木桩练习   命中 %d 次   累计伤害 %d\n左键短按轻击 / 长按松开重击   右键格挡\nA D 移动   Space 跳跃   Shift 闪避   R 重置   Esc 暂停" % [enemy.hits,enemy.total_damage]
- if player.charging: message.text="蓄力就绪 · 松开左键重击" if player.charge_time>=player.charge_threshold else "蓄力…"
+ var status: String="木桩练习   命中 %d 次   累计伤害 %d" % [enemy.get("hits"),enemy.get("total_damage")] if dummy_mode else "荆轲 生命 %d / 100  架势 %d     秦舞阳 架势 %d / 100" % [player.stats.health,player.stats.posture,enemy.stats.posture]
+ hud.text=status+"\n左键短按轻击 / 长按松开重击   右键格挡/弹反   破势后靠近 E 制伏\nA D 移动   Space 跳跃   Shift 闪避   R 重试   F2 切换木桩/对战   Esc 暂停"
+ if player.charging and not combat_over: message.text="蓄力就绪 · 松开左键重击" if player.charge_time>=player.charge_threshold else "蓄力…"
  if paused: message.text="已暂停"
  for s in sparks:
   s.p+=s.v*dt

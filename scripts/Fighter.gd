@@ -271,6 +271,9 @@ func ai_step() -> void:
  if stage<2:
   state="Guard" if stage==1 else "Idle"
   return
+ if cooldown>0:
+  state="Guard" if cooldown<.30 else "Recovery"
+  return
  if absf(target.position.x-position.x)>125:
   state="Approach"
   velocity.x=facing*135

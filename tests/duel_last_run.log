@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS Qin is default opponent
+PASS AI cycles all three attacks
+PASS AI guards after recovery
+PASS parry breaks enemy posture
+PASS E completes sparring
+PASS dummy mode remains available
+RESULT failures=0

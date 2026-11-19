@@ -9,3 +9,5 @@ Godot 4.7.2 打开 project.godot，F5。
 参考：https://www.gamedeveloper.com/design/5-tips-to-make-your-game-animations-better ，https://github.com/CodingQuests/godot-hitbox-hurtbox 。实现为本项目原创调校。
 
 跳跃：按住Space实测约178像素，短按约83像素（5个物理帧后松开），下落加速。保留起跳缓冲与离地宽容窗口。
+
+默认恢复秦舞阳对战（红色衣装），横斩、突刺、双连击，后摇末段会格挡。敌人架势满后靠近按E制伏；R重试，F2可随时切换木桩/对战。角色与跳跃、震屏调校保留。
