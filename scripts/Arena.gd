@@ -39,7 +39,7 @@ func _ready() -> void:
  ground.add_child(cs)
  add_child(ground)
  player=preload("res://scenes/Player.tscn").instantiate()
- enemy=preload("res://scenes/QinWuyang.tscn").instantiate()
+ enemy=preload("res://scenes/TrainingDummy.tscn").instantiate()
  player.position=Vector2(450,580)
  enemy.position=Vector2(800,580)
  add_child(player)
@@ -66,7 +66,7 @@ func _ready() -> void:
  message.add_theme_font_size_override("font_size",22)
  layer.add_child(message)
  sound=AudioStreamPlayer.new()
- sound.stream=preload("res://assets/clash.wav")
+ sound.stream=preload("res://assets/wood_hit.wav")
  add_child(sound)
 func feedback(kind: String, from_enemy: bool) -> void:
  var struck: Fighter=enemy if from_enemy else player
@@ -80,8 +80,8 @@ func feedback(kind: String, from_enemy: bool) -> void:
   sound.pitch_scale=1.45 if kind=="parry" else (.70 if impact_heavy else 1.05)
   sound.volume_db=-3 if kind=="parry" else (-5 if impact_heavy else -10)
   sound.play()
-  shake=5 if kind=="parry" else (3.5 if impact_heavy else 1.4)
-  camera_kick=struck.last_hit_direction*(6 if impact_heavy else 2.5)
+  shake=10 if kind=="parry" else (12.0 if impact_heavy else 6.0)
+  camera_kick=struck.last_hit_direction*(11 if impact_heavy else 5)
   impact=.10 if impact_heavy else .055
   impact_origin=struck.position-Vector2(0,55)
   for i in range(24 if kind=="parry" else (18 if impact_heavy else 9)):
@@ -92,19 +92,11 @@ func _process(dt: float) -> void:
   paused=not paused
   player.enabled=not paused
   enemy.enabled=not paused
- if enemy.state=="Stagger" and Input.is_action_just_pressed("interact") and player.position.distance_to(enemy.position)<180:
-  combat_over=true
-  enemy.state="Defeated"
-  player.enabled=false
-  enemy.enabled=false
-  message.text="切磋获胜 · R 重新开始"
- shake=move_toward(shake,0,40*dt)
+ shake=move_toward(shake,0,52*dt)
  camera_kick=move_toward(camera_kick,0,65*dt)
  camera.offset=Vector2(camera_kick+sin(Time.get_ticks_msec()*.12)*shake,cos(Time.get_ticks_msec()*.17)*shake*.45)
  impact=maxf(0,impact-dt)
- hud.text="荆轲  生命 %d  架势 %d       秦舞阳  架势 %d
-左键短按轻击 / 按住 0.28 秒后松开重击   右键格挡/弹反
-A D 移动   Space 跳跃   Shift 闪避   R 重置   Esc 暂停" % [player.stats.health,player.stats.posture,enemy.stats.posture]
+ hud.text="木桩练习   命中 %d 次   累计伤害 %d\n左键短按轻击 / 长按松开重击   右键格挡\nA D 移动   Space 跳跃   Shift 闪避   R 重置   Esc 暂停" % [enemy.hits,enemy.total_damage]
  if player.charging: message.text="蓄力就绪 · 松开左键重击" if player.charge_time>=player.charge_threshold else "蓄力…"
  if paused: message.text="已暂停"
  for s in sparks:

@@ -6,3 +6,5 @@
 
 ## 当前默认战斗版
 Samurai [Animated]，作者 DezrasDragons（基于 Jason-Em Classic Hero），CC0，允许商用无需署名。来源 https://opengameart.org/content/samurai-animated ，原始下载 https://opengameart.org/sites/default/files/Samurai.zip ，本地 assets/samurai/ 。默认动画资源 resources/Samurai.tres。旧 SpriteCanvas 素材仅保留旧关卡兼容。
+
+当前角色：Martial Hero 3 / LuizMelo，CC0，可商用无需署名。官方来源 https://luizmelo.itch.io/martial-hero-3 ，通过官方零元入口下载。原包许可证 assets/martial_hero3/License.txt。木桩程序绘制，木质音效本项目合成。

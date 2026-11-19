@@ -1,0 +1,18 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS dummy replaces Qin
+PASS new hero frames
+PASS first light animation
+PASS light collision hits once
+PASS second light animation
+PASS heavy uses third attack
+PASS heavy and repeat hit totals
+PASS dummy stays anchored and never attacks
+PASS dummy does not damage player
+PASS strong heavy shake and recoil
+PASS dedicated hurt animation
+RESULT failures=0
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

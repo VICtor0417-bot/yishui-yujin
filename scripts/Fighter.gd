@@ -26,6 +26,7 @@ var attack: AttackData
 var struck: bool = false
 var hit_targets: Array[int] = []
 var visual_time: float = 0.0
+var swing_index: int = 0
 var last_hit_heavy: bool = false
 var last_hit_direction: float = 1.0
 var combo_left: int = 0
@@ -65,9 +66,9 @@ func _ready() -> void:
  hitbox.add_child(box)
  add_child(hitbox)
  sprite = AnimatedSprite2D.new()
- sprite.sprite_frames = preload("res://resources/Samurai.tres")
- sprite.position.y = -56
- sprite.scale = Vector2(4,4)
+ sprite.sprite_frames = preload("res://resources/MartialHero3.tres")
+ sprite.position = Vector2(-15,-57)
+ sprite.scale = Vector2(3,3)
  if enemy: sprite.modulate = Color(.95,.65,.55)
  sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
  sprite.speed_scale=0.0 # Only the combat clock advances frames.
@@ -99,6 +100,7 @@ func reset_inputs() -> void:
  guard_age=99
 func start_attack(data: AttackData) -> void:
  if state in ["Attack", "Stagger", "Hurt", "Defeated", "Dodge"]: return
+ swing_index+=1
  attack = data
  state = "Attack"
  timer = 0.0
@@ -179,7 +181,7 @@ func _physics_process(dt: float) -> void:
   if timer >= attack.windup + attack.active + attack.recovery:
    state = "Recovery"
    timer = 0
-   cooldown = .6
+   if enemy: cooldown = .6
    if combo_left > 0:
     combo_left -= 1
     start_attack(preload("res://resources/Combo.tres"))
@@ -196,8 +198,8 @@ func update_visual(dt: float) -> void:
  sprite.flip_h=facing<0
  var anim: String="idle"
  if absf(velocity.x)>1: anim="run"
- if not is_on_floor(): anim="jump"
- if state=="Attack": anim="attack" if attack.damage<15 else "skill"
+ if not is_on_floor(): anim="jump" if velocity.y<0 else "fall"
+ if state=="Attack": anim=("attack" if swing_index%2==1 else "attack2") if attack.damage<15 else "skill"
  if state in ["Hurt","Stagger"]: anim="hurt"
  if state=="Guard" or charging: anim="attack"
  if sprite.animation!=anim:
@@ -208,9 +210,9 @@ func update_visual(dt: float) -> void:
  if state=="Attack":
   if timer<attack.windup: frame_=mini(1,int(timer/maxf(.01,attack.windup)*2))
   elif timer<attack.windup+attack.active:
-   frame_=2+mini(2,int((timer-attack.windup)/maxf(.01,attack.active)*3))
+   frame_=2+mini(1,int((timer-attack.windup)/maxf(.01,attack.active)*2))
   else:
-   frame_=5+mini(2,int((timer-attack.windup-attack.active)/maxf(.01,attack.recovery)*3))
+   frame_=4+mini(count_-5,int((timer-attack.windup-attack.active)/maxf(.01,attack.recovery)*(count_-4)))
  elif state=="Guard": frame_=1
  elif charging:
   frame_=1 if charge_time>=charge_threshold else 0
