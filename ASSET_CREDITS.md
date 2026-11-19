@@ -3,3 +3,6 @@
 - 比较备选：Samurai [Animated] / DezrasDragons，CC0，https://opengameart.org/content/samurai-animated 。未下载：选择动作更完整的前者。
 - 河岸、山景、火花：本项目程序绘制。金属碰撞声：本项目合成，无第三方音频。
 - 中文字体使用 Windows 系统字体，不分发字体文件。
+
+## 当前默认战斗版
+Samurai [Animated]，作者 DezrasDragons（基于 Jason-Em Classic Hero），CC0，允许商用无需署名。来源 https://opengameart.org/content/samurai-animated ，原始下载 https://opengameart.org/sites/default/files/Samurai.zip ，本地 assets/samurai/ 。默认动画资源 resources/Samurai.tres。旧 SpriteCanvas 素材仅保留旧关卡兼容。

@@ -2,7 +2,9 @@
 [ext_resource type="Script" path="res://scripts/AttackData.gd" id="1"]
 [resource]
 script=ExtResource("1")
-windup=0.42
+windup=0.13
 reach=165.0
 damage=16.0
 pressure=24.0
+active=0.1
+recovery=0.26

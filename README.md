@@ -1,10 +1,8 @@
-# 荆轲：易水余烬
-Godot 4.7.2 / Compatibility。导入 project.godot 后 F5；也可打开 scenes/RiverbankLevel.tscn 按 F6。
+# 纯战斗测试版
+Godot 4.7.2 导入 project.godot，F5 运行。默认已移除剧情、教学和河岸背景，旧关卡仅留档。
 
-E / Enter 逐句对话；A D 移动；Space 跳；J 轻击；K 重击；L 按住格挡，按下后 0.16 秒精准弹反；Shift 闪避；Esc 暂停。面向对手才可格挡。按教学完成五阶段，失衡后靠近按 E。失败按 E 重试。
+A/D 移动，Space 跳跃，Shift 闪避。鼠标左键短按松开轻击，按住至少 0.28 秒松开重击；右键按住格挡，按下后 0.16 秒弹反。E 制伏失衡敌人。R 重置，Esc 暂停。
 
-参数在 resources/*tres 与 CombatComponent.gd。动画统一位于 resources/Swordsman.tres，替换纹理与帧映射即可；Guard 用 attack 第3帧、处决用第10帧，失衡复用 hurt。双方在友好切磋中不发生真实死亡。
+轻击前摇 0.07 秒、后摇 0.16 秒；重击前摇 0.13 秒、后摇 0.26 秒。输入缓冲 0.18 秒；攻击有效阶段后可用防御和闪避取消后摇。受击与弹反局部顿帧，不使用 Engine.time_scale。
 
-结构：Fighter 角色状态与物理；CombatComponent 数值；AttackData Resource 攻击参数；TutorialManager 进度；DialogueManager 剧情；Riverbank 场景呈现及流程。
-
-测试：引擎命令行 --headless --path 项目 --editor --quit 导入，--headless --path 项目 --script res://tests/smoke.gd 运行集成测试。
+角色统一换为 DezrasDragons 的 CC0 Samurai，40×29 等大画布、统一脚底锚点；攻击按战斗时钟指定帧，命中对齐刀锋伸展。格挡复用 attack_1，受击复用 x_2。
