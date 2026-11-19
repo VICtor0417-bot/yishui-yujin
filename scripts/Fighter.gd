@@ -1,6 +1,7 @@
 class_name Fighter
 extends CharacterBody2D
 signal resolved(kind: String)
+signal swung(heavy: bool)
 @export var enemy: bool = false
 @export var charge_threshold: float = 0.28
 var charge_time: float = 0.0
@@ -27,6 +28,8 @@ var struck: bool = false
 var hit_targets: Array[int] = []
 var visual_time: float = 0.0
 var swing_index: int = 0
+var combo_gap: float = 0.0
+var swing_sound_played: bool = false
 var last_hit_heavy: bool = false
 var last_hit_direction: float = 1.0
 var combo_left: int = 0
@@ -83,7 +86,7 @@ func _input(event: InputEvent) -> void:
  if event.is_action_released("strike") and charging:
   charging=false
   queued_attack=preload("res://resources/Heavy.tres") if charge_time>=charge_threshold else preload("res://resources/Light.tres")
-  buffer_left=.18
+  buffer_left=.24
  if event.is_action_pressed("guard"):
   guard_age=0
   charging=false
@@ -100,21 +103,28 @@ func reset_inputs() -> void:
  guard_age=99
 func start_attack(data: AttackData) -> void:
  if state in ["Attack", "Stagger", "Hurt", "Defeated", "Dodge"]: return
+ if combo_gap>.65: swing_index=0
  swing_index+=1
+ combo_gap=0
+ swing_sound_played=false
  attack = data
  state = "Attack"
  timer = 0.0
  struck = false
  hit_targets.clear()
- facing = signf(target.position.x-position.x)
- if facing == 0: facing = 1
+ # Aim within nearby engagement range; distant targets do not flip the player.
+ if enemy or absf(target.position.x-position.x)<220:
+  facing=1.0 if target.position.x>=position.x else -1.0
 func _physics_process(dt: float) -> void:
  if not enabled:
   reset_inputs()
   return
  if frozen > 0:
-  frozen = maxf(0.0,frozen-dt)
-  return
+  var stopped: float=minf(frozen,dt)
+  frozen-=stopped
+  dt-=stopped
+  if dt<=0: return
+ if state!="Attack": combo_gap+=dt
  guard_age+=dt
  if charging: charge_time+=dt
  buffer_left=maxf(0,buffer_left-dt)
@@ -153,14 +163,23 @@ func _physics_process(dt: float) -> void:
  velocity.x = 0
  if state == "Defeated": return
  if state in ["Hurt", "Stagger", "Dodge"]:
-  if state == "Dodge": velocity.x = facing * 720
+  if state == "Dodge": velocity.x = facing * lerpf(850,380,clampf(timer/.20,0,1))
   if timer > (2.8 if state == "Stagger" else (.20 if state=="Dodge" else .18)):
    if state == "Stagger": stats.posture = 25
    state = "Recovery"
    timer = 0
  elif state == "Attack":
-  if not enemy and timer < attack.windup+attack.active:
-   velocity.x=facing*(170 if attack.damage<15 else 250)
+  if not swing_sound_played and timer>=attack.windup:
+   swing_sound_played=true
+   swung.emit(attack.damage>=15)
+  if not enemy:
+   if timer>=attack.windup and timer<attack.windup+attack.active:
+    # Approach only until sword distance; repeated hits never push through the dummy.
+    var gap: float=(target.position.x-position.x)*facing
+    if gap>82:
+     velocity.x=facing*minf((gap-82)/maxf(dt,.001),240 if attack.damage<15 else 340)
+   elif timer>=attack.windup+attack.active:
+    velocity.x=Input.get_axis("left","right")*210
   if timer >= attack.windup and timer < attack.windup+attack.active:
    hitbox.position = Vector2(facing * attack.reach * .5, -45)
    (hitbox.get_child(0).shape as RectangleShape2D).size.x = attack.reach
@@ -196,12 +215,13 @@ func _physics_process(dt: float) -> void:
 func update_visual(dt: float) -> void:
  visual_time+=dt
  sprite.flip_h=facing<0
+ sprite.position.x=-15*facing
  var anim: String="idle"
  if absf(velocity.x)>1: anim="run"
  if not is_on_floor(): anim="jump" if velocity.y<0 else "fall"
  if state=="Attack": anim=("attack" if swing_index%2==1 else "attack2") if attack.damage<15 else "skill"
  if state in ["Hurt","Stagger"]: anim="hurt"
- if state=="Guard" or charging: anim="attack"
+ if state=="Guard" or (charging and state!="Attack"): anim="attack"
  if sprite.animation!=anim:
   sprite.animation=anim
   visual_time=0

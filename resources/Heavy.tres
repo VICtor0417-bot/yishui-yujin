@@ -2,14 +2,14 @@
 [ext_resource type="Script" path="res://scripts/AttackData.gd" id="1"]
 [resource]
 script=ExtResource("1")
-windup=0.13
+windup=0.08
 reach=165.0
 damage=16.0
 pressure=24.0
 active=0.1
-recovery=0.26
+recovery=0.23
 combo_after=0.10
 guard_after=0.07
 dodge_after=0.04
-hitstop=0.075
+hitstop=0.085
 knockback_force=290.0

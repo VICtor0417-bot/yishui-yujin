@@ -11,8 +11,7 @@ PASS dummy stays anchored and never attacks
 PASS dummy does not damage player
 PASS strong heavy shake and recoil
 PASS dedicated hurt animation
+PASS six attacks do not drift through dummy
+PASS buffering charge preserves current attack animation
+PASS hitstop consumes exact duration and retains remainder
 RESULT failures=0
-WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
-   at: cleanup (core/object/object.cpp:2536)
-ERROR: 1 resources still in use at exit (run with --verbose for details).
-   at: clear (core/io/resource.cpp:822)

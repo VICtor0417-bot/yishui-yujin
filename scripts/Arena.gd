@@ -7,6 +7,7 @@ var shake: float = 0
 var impact: float = 0
 var camera: Camera2D
 var sparks: Array[Dictionary] = []
+var swing_sound: AudioStreamPlayer
 var sound: AudioStreamPlayer
 var paused: bool = false
 var combat_over: bool = false
@@ -68,6 +69,13 @@ func _ready() -> void:
  sound=AudioStreamPlayer.new()
  sound.stream=preload("res://assets/wood_hit.wav")
  add_child(sound)
+ swing_sound=AudioStreamPlayer.new()
+ swing_sound.stream=preload("res://assets/swing.wav")
+ add_child(swing_sound)
+ player.swung.connect(func(heavy: bool) -> void:
+  swing_sound.pitch_scale=.8 if heavy else 1.2
+  swing_sound.volume_db=-13 if heavy else -18
+  swing_sound.play())
 func feedback(kind: String, from_enemy: bool) -> void:
  var struck: Fighter=enemy if from_enemy else player
  if kind=="down":
@@ -77,7 +85,7 @@ func feedback(kind: String, from_enemy: bool) -> void:
  message.text={"hit":"命中", "parry":"精准弹反！", "block":"格挡", "break":"破势 · 靠近按 E 制伏", "down":"倒地 · R 重试"}.get(kind,kind)
  if kind in ["hit","parry","block","break"]:
   impact_heavy=struck.last_hit_heavy
-  sound.pitch_scale=1.45 if kind=="parry" else (.70 if impact_heavy else 1.05)
+  sound.pitch_scale=(.70 if impact_heavy else 1.05)+randf_range(-.06,.06)
   sound.volume_db=-3 if kind=="parry" else (-5 if impact_heavy else -10)
   sound.play()
   shake=10 if kind=="parry" else (12.0 if impact_heavy else 6.0)
@@ -105,7 +113,7 @@ func _process(dt: float) -> void:
  sparks=sparks.filter(func(s: Dictionary) -> bool: return s.t>0)
  queue_redraw()
 func _draw() -> void:
- draw_rect(Rect2(0,0,1280,720),Color("151923"))
+ draw_rect(Rect2(-40,-40,1360,800),Color("151923"))
  draw_rect(Rect2(0,580,1280,140),Color("242936"))
  draw_line(Vector2(80,580),Vector2(1200,580),Color("707d95"),2)
  for x in range(80,1240,80): draw_line(Vector2(x,580),Vector2(x,588),Color("454d62"),1)

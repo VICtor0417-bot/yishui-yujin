@@ -19,7 +19,7 @@ func receive(source: Fighter, data: AttackData) -> void:
  total_damage+=data.damage
  last_hit_heavy=data.damage>=15
  last_hit_direction=source.facing
- recoil_speed+=source.facing*(3.8 if last_hit_heavy else 2.2)
+ recoil_speed=clampf(recoil_speed+source.facing*(3.8 if last_hit_heavy else 2.2),-5,5)
  source.frozen=data.hitstop
  flash_left=.09
  resolved.emit("hit")
