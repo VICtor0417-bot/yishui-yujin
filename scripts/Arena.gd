@@ -10,6 +10,9 @@ var sparks: Array[Dictionary] = []
 var sound: AudioStreamPlayer
 var paused: bool = false
 var combat_over: bool = false
+var camera_kick: float = 0.0
+var impact_origin: Vector2 = Vector2.ZERO
+var impact_heavy: bool = false
 func _ready() -> void:
  var font := SystemFont.new()
  font.font_names=PackedStringArray(["Microsoft YaHei"])
@@ -73,13 +76,16 @@ func feedback(kind: String, from_enemy: bool) -> void:
   enemy.enabled=false
  message.text={"hit":"命中", "parry":"精准弹反！", "block":"格挡", "break":"破势 · 靠近按 E 制伏", "down":"倒地 · R 重试"}.get(kind,kind)
  if kind in ["hit","parry","block","break"]:
-  sound.pitch_scale=1.4 if kind=="parry" else .85
-  sound.volume_db=-4 if kind=="hit" else -8
+  impact_heavy=struck.last_hit_heavy
+  sound.pitch_scale=1.45 if kind=="parry" else (.70 if impact_heavy else 1.05)
+  sound.volume_db=-3 if kind=="parry" else (-5 if impact_heavy else -10)
   sound.play()
-  shake=7 if kind=="parry" else 3
-  impact=.09
-  for i in range(20):
-   sparks.append({"p":struck.position-Vector2(0,55),"v":Vector2(randf_range(-350,350),randf_range(-280,100)),"t":.25})
+  shake=5 if kind=="parry" else (3.5 if impact_heavy else 1.4)
+  camera_kick=struck.last_hit_direction*(6 if impact_heavy else 2.5)
+  impact=.10 if impact_heavy else .055
+  impact_origin=struck.position-Vector2(0,55)
+  for i in range(24 if kind=="parry" else (18 if impact_heavy else 9)):
+   sparks.append({"p":impact_origin,"v":Vector2(struck.last_hit_direction*randf_range(80,420),randf_range(-230,120)),"t":.24})
 func _process(dt: float) -> void:
  if Input.is_action_just_pressed("restart"): get_tree().reload_current_scene()
  if Input.is_action_just_pressed("pause") and not combat_over:
@@ -93,7 +99,8 @@ func _process(dt: float) -> void:
   enemy.enabled=false
   message.text="切磋获胜 · R 重新开始"
  shake=move_toward(shake,0,40*dt)
- camera.offset=Vector2(randf_range(-shake,shake),randf_range(-shake,shake))
+ camera_kick=move_toward(camera_kick,0,65*dt)
+ camera.offset=Vector2(camera_kick+sin(Time.get_ticks_msec()*.12)*shake,cos(Time.get_ticks_msec()*.17)*shake*.45)
  impact=maxf(0,impact-dt)
  hud.text="荆轲  生命 %d  架势 %d       秦舞阳  架势 %d
 左键短按轻击 / 按住 0.28 秒后松开重击   右键格挡/弹反
@@ -110,6 +117,8 @@ func _draw() -> void:
  draw_rect(Rect2(0,580,1280,140),Color("242936"))
  draw_line(Vector2(80,580),Vector2(1200,580),Color("707d95"),2)
  for x in range(80,1240,80): draw_line(Vector2(x,580),Vector2(x,588),Color("454d62"),1)
+ if impact>0:
+  draw_line(impact_origin-Vector2(18,28),impact_origin+Vector2(18,28),Color(1,.95,.8,impact*10),4 if impact_heavy else 2)
  for s in sparks: draw_line(s.p,s.p-s.v*.035,Color(1,.85,.5,s.t*4),2)
  for f in [player,enemy]:
   if f.state=="Attack" and f.timer>=f.attack.windup and f.timer<f.attack.windup+f.attack.active:

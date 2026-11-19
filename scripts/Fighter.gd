@@ -24,6 +24,10 @@ var invincible: float = 0.0
 var cooldown: float = 0.0
 var attack: AttackData
 var struck: bool = false
+var hit_targets: Array[int] = []
+var visual_time: float = 0.0
+var last_hit_heavy: bool = false
+var last_hit_direction: float = 1.0
 var combo_left: int = 0
 var ai_cycle: int = 0
 var moved: float = 0.0
@@ -66,13 +70,15 @@ func _ready() -> void:
  sprite.scale = Vector2(4,4)
  if enemy: sprite.modulate = Color(.95,.65,.55)
  sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+ sprite.speed_scale=0.0 # Only the combat clock advances frames.
  add_child(sprite)
 # Capture edges before hitstop, so brief clicks are not lost between physics ticks.
 func _input(event: InputEvent) -> void:
- if enemy or not enabled: return
+ if enemy or not enabled or state in ["Hurt","Stagger","Defeated"]: return
  if event.is_action_pressed("strike") and not event.is_echo():
   charging=true
   charge_time=0
+  if state!="Attack": update_visual(0.0)
  if event.is_action_released("strike") and charging:
   charging=false
   queued_attack=preload("res://resources/Heavy.tres") if charge_time>=charge_threshold else preload("res://resources/Light.tres")
@@ -97,33 +103,47 @@ func start_attack(data: AttackData) -> void:
  state = "Attack"
  timer = 0.0
  struck = false
+ hit_targets.clear()
  facing = signf(target.position.x-position.x)
  if facing == 0: facing = 1
 func _physics_process(dt: float) -> void:
  if not enabled:
   reset_inputs()
   return
+ if frozen > 0:
+  frozen = maxf(0.0,frozen-dt)
+  return
  guard_age+=dt
  if charging: charge_time+=dt
- if frozen > 0:
-  frozen -= dt
-  return
- if not enabled: return
  buffer_left=maxf(0,buffer_left-dt)
  jump_buffer=maxf(0,jump_buffer-dt)
  dodge_buffer=maxf(0,dodge_buffer-dt)
  flash_left=maxf(0,flash_left-dt)
  coyote=.10 if is_on_floor() else maxf(0,coyote-dt)
  if not enemy and state not in ["Hurt","Stagger","Defeated","Dodge"]:
-  if dodge_buffer>0 and cooldown<=0 and (state!="Attack" or timer>attack.windup+attack.active):
+  var active_end: float = attack.windup+attack.active if state=="Attack" else 0.0
+  # Defensive actions win over a queued strike; no extra swing after cancelling.
+  if dodge_buffer>0 and cooldown<=0 and (state!="Attack" or timer>=active_end+attack.dodge_after):
+   var axis: float=Input.get_axis("left","right")
+   if axis!=0: facing=signf(axis)
    state="Dodge"
    timer=0
    dodge_buffer=0
    invincible=.20
    cooldown=.43
    charging=false
-  elif state=="Attack" and timer>attack.windup+attack.active+.05 and Input.is_action_pressed("guard"):
+   queued_attack=null
+   buffer_left=0
+  elif state=="Attack" and timer>=active_end+attack.guard_after and Input.is_action_pressed("guard"):
    state="Guard"
+   queued_attack=null
+   buffer_left=0
+  elif state=="Attack" and timer>=active_end+attack.combo_after and buffer_left>0 and queued_attack!=null:
+   var next: AttackData=queued_attack
+   queued_attack=null
+   buffer_left=0
+   state="Recovery"
+   start_attack(next)
  invincible = maxf(0, invincible-dt)
  cooldown -= dt
  timer += dt
@@ -139,8 +159,7 @@ func _physics_process(dt: float) -> void:
  elif state == "Attack":
   if not enemy and timer < attack.windup+attack.active:
    velocity.x=facing*(170 if attack.damage<15 else 250)
-  if timer >= attack.windup and not struck:
-   struck = true
+  if timer >= attack.windup and timer < attack.windup+attack.active:
    hitbox.position = Vector2(facing * attack.reach * .5, -45)
    (hitbox.get_child(0).shape as RectangleShape2D).size.x = attack.reach
    # Shape query uses the same physical hurtbox layer, once per swing.
@@ -151,7 +170,12 @@ func _physics_process(dt: float) -> void:
    query.collide_with_areas = true
    query.collide_with_bodies = false
    for result in get_world_2d().direct_space_state.intersect_shape(query):
-    if result.collider == target.hurtbox: target.receive(self, attack)
+    var victim: Area2D=result.collider
+    var id: int=victim.get_instance_id()
+    if victim == target.hurtbox and not hit_targets.has(id):
+     hit_targets.append(id)
+     struck=true
+     target.receive(self, attack)
   if timer >= attack.windup + attack.active + attack.recovery:
    state = "Recovery"
    timer = 0
@@ -166,27 +190,35 @@ func _physics_process(dt: float) -> void:
  velocity.y += 1500 * dt
  move_and_slide()
  position.x = clampf(position.x, 90, 1190)
- sprite.flip_h = facing < 0
- var anim := "idle"
+ update_visual(dt)
+func update_visual(dt: float) -> void:
+ visual_time+=dt
+ sprite.flip_h=facing<0
+ var anim: String="idle"
  if absf(velocity.x)>1: anim="run"
  if not is_on_floor(): anim="jump"
  if state=="Attack": anim="attack" if attack.damage<15 else "skill"
  if state in ["Hurt","Stagger"]: anim="hurt"
- if sprite.animation!=anim: sprite.play(anim)
+ if state=="Guard" or charging: anim="attack"
+ if sprite.animation!=anim:
+  sprite.animation=anim
+  visual_time=0
+ var count_: int=sprite.sprite_frames.get_frame_count(anim)
+ var frame_: int=0
  if state=="Attack":
-  sprite.pause()
-  # Frame 2 is the blade extension: sync impact to configured windup.
-  var phase: float = timer / maxf(.01,attack.windup)
-  var index: int = mini(1,int(phase*2))
-  if timer>=attack.windup:
-   index=2+mini(5,int((timer-attack.windup)/maxf(.01,attack.active+attack.recovery)*6))
-  sprite.frame=index
- elif state=="Guard" or charging:
-  sprite.play("attack")
-  sprite.pause()
-  sprite.frame=0 if charging else 1
- elif not sprite.is_playing(): sprite.play(anim)
- sprite.self_modulate = Color(3,3,3) if flash_left>0 else Color.WHITE
+  if timer<attack.windup: frame_=mini(1,int(timer/maxf(.01,attack.windup)*2))
+  elif timer<attack.windup+attack.active:
+   frame_=2+mini(2,int((timer-attack.windup)/maxf(.01,attack.active)*3))
+  else:
+   frame_=5+mini(2,int((timer-attack.windup-attack.active)/maxf(.01,attack.recovery)*3))
+ elif state=="Guard": frame_=1
+ elif charging:
+  frame_=1 if charge_time>=charge_threshold else 0
+ elif sprite.sprite_frames.get_animation_loop(anim):
+  frame_=int(visual_time*sprite.sprite_frames.get_animation_speed(anim))%count_
+ else: frame_=mini(count_-1,int(visual_time*sprite.sprite_frames.get_animation_speed(anim)))
+ sprite.frame=clampi(frame_,0,count_-1)
+ sprite.self_modulate=Color(3,3,3) if flash_left>0 else (Color(1.4,1.2,.8) if charging and charge_time>=charge_threshold else Color.WHITE)
 func player_step(_dt: float) -> void:
  var axis := Input.get_axis("left","right")
  state="Idle"
@@ -226,15 +258,20 @@ func ai_step() -> void:
   start_attack(data)
 func receive(source: Fighter, data: AttackData) -> void:
  if invincible>0 or state in ["Defeated","Stagger"]: return
+ last_hit_heavy=data.damage>=15
+ last_hit_direction=source.facing
  var front: bool = (source.position.x-position.x)*facing>=0
  if state=="Guard" and front:
   if not enemy and guard_age <= stats.parry_window:
    source.state="Recovery"
    source.timer=0
    source.cooldown=.7
+   source.combo_left=0
    if source.stats.pressure(stats.parry_pressure): source.break_posture()
    frozen=.07
    source.frozen=.07
+   source.update_visual(0.0)
+   update_visual(0.0)
    resolved.emit("parry")
   else:
    if stats.pressure(data.pressure): break_posture()
@@ -243,9 +280,13 @@ func receive(source: Fighter, data: AttackData) -> void:
    resolved.emit("hit" if enemy and stage==1 else "block")
   return
  flash_left=.10
- frozen=.055 if data.damage<15 else .085
+ frozen=data.hitstop
  source.frozen=frozen
- knockback=source.facing*(150 if data.damage<15 else 300)
+ knockback=source.facing*data.knockback_force
+ charging=false
+ queued_attack=null
+ buffer_left=0
+ update_visual(0.0)
  if enemy:
   if stats.pressure(data.pressure): break_posture()
  else:
@@ -253,6 +294,7 @@ func receive(source: Fighter, data: AttackData) -> void:
  if state!="Stagger":
   state="Hurt"
   timer=0
+ update_visual(0.0)
  resolved.emit("hit")
  if stats.health<=0:
   state="Defeated"
@@ -260,4 +302,5 @@ func receive(source: Fighter, data: AttackData) -> void:
 func break_posture() -> void:
  state="Stagger"
  timer=0
+ reset_inputs()
  resolved.emit("break")
