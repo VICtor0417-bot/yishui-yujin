@@ -1,0 +1,11 @@
+config_version=5
+[application]
+config/name="荆轲：易水余烬"
+run/main_scene="res://scenes/RiverbankLevel.tscn"
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.04,0.08,0.1,1)

@@ -1,0 +1,22 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS opening dialogue loaded
+PASS gravity and ground collision
+PASS movement input
+PASS jump input
+stage 1 mode play
+PASS movement tutorial advances
+PASS three physical attack hits advance tutorial
+PASS ordinary guard and tutorial
+PASS two precise parries and tutorial
+PASS outside 0.16 second window is ordinary guard
+PASS posture break
+PASS dodge invulnerability
+PASS hurt and health
+PASS hurt prevents attack
+PASS AI thrust selection
+PASS AI double attack selection
+PASS finisher trigger
+PASS finisher leads to ending dialogue
+PASS completion screen
+RESULT failures=0
