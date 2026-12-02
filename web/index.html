@@ -105,7 +105,10 @@ body {
       try { ctx = new Orig(...arguments); } catch(e) { log('new ctx ERR ' + e); throw e; }
       try { window.__audioCtxs.push(ctx); } catch(e){}
       try {
-        ctx.addEventListener('statechange', function(){ log('ctx state -> ' + ctx.state); });
+        ctx.addEventListener('statechange', function(){
+          log('ctx state -> ' + ctx.state);
+          if (ctx.state === 'suspended') { try { ctx.resume(); } catch(e){} }
+        });
       } catch(e){}
       return ctx;
     }
@@ -157,7 +160,7 @@ body {
 		</canvas>
 		<div id="always-load-note" style="position:fixed;left:0;right:0;top:32%;z-index:99999;text-align:center;pointer-events:none;font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;">
 			<div style="color:#e9dfc8;font-size:clamp(26px,4.2vw,46px);letter-spacing:.14em;text-shadow:0 2px 14px rgba(0,0,0,.85);">正在加载，请耐心等待</div>
-			<div style="margin-top:16px;color:#b9ab90;font-size:clamp(13px,1.7vw,19px);letter-spacing:.10em;opacity:.9;">首次进入需下载约 186MB，请保持页面开启</div>
+			<div style="margin-top:16px;color:#b9ab90;font-size:clamp(13px,1.7vw,19px);letter-spacing:.10em;opacity:.9;">首次进入需下载约 92MB，请保持页面开启</div>
 		</div>
 		<script id="always-load-note-hide">
 		(function(){
@@ -368,6 +371,8 @@ const engine = new Engine(GODOT_CONFIG);
       var states = [];
       for (var i=0;i<list.length;i++) states.push(list[i].state);
       add('ctxs=' + list.length + ' [' + states.join(',') + ']');
+    var lg = (window.__audioLogs || []).slice(-4).join(' | ');
+    if (lg) add('log: ' + lg);
     }
     status(); setInterval(status, 1200);
 
@@ -416,6 +421,16 @@ const engine = new Engine(GODOT_CONFIG);
       } catch(e) { add('html ERR ' + e); }
     });
     add('\u70b9\u4e24\u4e2a\u6d4b\u8bd5\u6309\u94ae\uff0c\u770b\u80fd\u4e0d\u80fd\u542c\u5230\u6ef4\u58f0');
+    mkBtn('\u5f3a\u5236\u6062\u590d\u97f3\u9891', 120, function(){
+      try {
+        var list = window.__audioCtxs || [];
+        add('manual resume x' + list.length);
+        for (var i=0;i<list.length;i++){
+          (function(c){ c.resume().then(function(){ add('resume ok -> ' + c.state); }).catch(function(e){ add('resume ERR ' + e); }); })(list[i]);
+        }
+        if (window.__unlockAudio) window.__unlockAudio();
+      } catch(e) { add('manual ERR ' + e); }
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
