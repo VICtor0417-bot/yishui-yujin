@@ -284,6 +284,32 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 }());
 		</script>
-	</body>
+	<div id="sound-enable" style="display:none;position:fixed;right:14px;bottom:14px;z-index:99999;background:rgba(18,18,18,.9);border:1px solid #e9dfc8;border-radius:24px;color:#e9dfc8;font-family:'Noto Sans SC',sans-serif;font-size:14px;padding:10px 16px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.5)">🔊 点击开启声音</div>
+<script id="sound-enable-js">
+(function(){
+  var btn=document.createElement('div');
+  btn.id='sound-enable';
+  btn.textContent='🔊 点击开启声音';
+  btn.style.cssText='display:none;position:fixed;right:14px;bottom:14px;z-index:99999;background:rgba(18,18,18,.9);border:1px solid #e9dfc8;border-radius:24px;color:#e9dfc8;font-family:\'Noto Sans SC\',sans-serif;font-size:14px;padding:10px 16px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.5)';
+  document.body.appendChild(btn);
+  function unlock(){
+    var list=window.__audioCtxs||[];
+    for(var i=0;i<list.length;i++){ try{ if(list[i].state!=='running') list[i].resume(); }catch(e){} }
+  }
+  function allRunning(){
+    var list=window.__audioCtxs||[];
+    if(!list.length) return false;
+    for(var i=0;i<list.length;i++){ if(list[i].state!=='running') return false; }
+    return true;
+  }
+  btn.addEventListener('click',function(e){ e.stopPropagation(); unlock(); btn.style.display='none'; },{capture:true});
+  setInterval(function(){
+    if(allRunning()){ btn.style.display='none'; return; }
+    var list=window.__audioCtxs||[];
+    btn.style.display = list.length>0 ? 'block' : 'none';
+  },800);
+})();
+</script>
+</body>
 </html>
 
