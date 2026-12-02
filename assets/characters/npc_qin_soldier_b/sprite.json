@@ -1,0 +1,94 @@
+{
+ "id": "npc_qin_soldier_b",
+ "display_name": "秦兵",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  140,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 76,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_原设列阵_v02.png",
+ "source": "tools/sprites/build_npcs_v2.py",
+ "animations": {
+  "idle": {
+   "file": "v15_idle.png",
+   "columns": 1,
+   "frames": 1,
+   "fps": 4,
+   "loop": true
+  },
+  "move": {
+   "file": "v10_move.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    140,
+    130,
+    125,
+    105,
+    140,
+    130,
+    125,
+    105
+   ]
+  },
+  "story_fall": {
+   "file": "v15_story_fall.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    50,
+    80,
+    100,
+    1100
+   ]
+  },
+  "run": {
+   "file": "v10_run.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    85,
+    85,
+    70,
+    80,
+    85,
+    85,
+    70,
+    80
+   ]
+  },
+  "v10_attack": {
+   "file": "v10_attack.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": false,
+   "milliseconds": [
+    160,
+    130,
+    160,
+    100,
+    60,
+    85,
+    115,
+    230
+   ]
+  }
+ },
+ "art": "v06:持盾秦卒",
+ "art_walk": "v08:持盾秦卒"
+}

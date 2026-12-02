@@ -1,0 +1,30 @@
+file                         dur s peak dB    LUFS       dc     KB type     seam d1/d2 x p99.9, lvl step dB (mid) | verdict
+music/title.ogg              114.3   -3.14  -17.49  0.00001   1431 loop     0.23/0.04  +1.5 (+3.0) | ok
+music/farewell.ogg           110.8   -1.41  -18.00  0.00000   1287 loop     0.05/0.18  +8.6 (+10.4) | ok
+music/farewell_song.ogg       92.2   -1.05  -17.05  0.00001   1360 one-shot head -240 tail -114 dBFS | ok
+music/river_night.ogg        120.0   -5.53  -18.48  0.00000   1506 loop     0.12/0.34  +4.7 (+10.8) | ok
+music/journey.ogg            114.3   -4.51  -17.99  0.00000   1763 loop     0.05/0.09  +5.8 (+7.3) | ok
+music/battle.ogg             116.4   -1.69  -17.04  0.00004   1972 loop     0.05/0.07  -0.5 (+1.0) | ok
+music/qin_palace.ogg         120.0   -1.14  -18.04  0.00002   1311 loop     0.11/0.45  +9.0 (+7.0) | ok
+music/tension.ogg             79.7   -0.92  -19.15  0.00001    959 one-shot head -26 tail -111 dBFS | ok
+music/boss_king.ogg          111.3   -2.67  -16.83  0.00002   1842 loop     0.07/0.14  +1.6 (+1.2) | ok
+music/escape.ogg             113.7   -1.94  -17.04  0.00003   1877 loop     0.10/0.04  +0.1 (+2.4) | ok
+music/lament.ogg              83.4   -8.36  -19.97  0.00000    702 one-shot head -240 tail -109 dBFS | ok
+music/return.ogg             125.2   -4.45  -18.49  0.00000   1380 loop     0.12/0.34  +11.1 (+13.3) | ok
+music/ending.ogg             139.5   -1.29  -17.51  0.00000   1777 one-shot head -240 tail -111 dBFS | ok
+music/spar_tense.ogg          71.1   -2.30  -18.03  0.00001   1103 loop     0.11/0.12  -0.0 (-0.7) | ok
+music/palace_strike.ogg       72.0   -3.74  -17.07  0.00001   1024 loop     0.46/0.59  +1.4 (+6.7) | ok
+
+file                         dur s peak dB    LUFS       dc     KB type     seam d1/d2 x p99.9, lvl step dB (mid) | verdict
+amb/amb_river.ogg             58.0   -9.92  -24.19  0.00002   1062 loop     0.38/0.41  +0.2 (+0.1) | ok
+amb/amb_reeds.ogg             59.4   -5.52  -24.15  0.00001   1715 loop     0.42/0.28  +0.4 (-0.1) | ok
+amb/amb_night.ogg             58.0   -9.21  -25.17  0.00000   1066 loop     0.14/0.13  +8.3 (+1.3) | ok
+amb/amb_rain.ogg              50.2   -7.48  -23.72  0.00000    922 loop     0.25/0.45  +0.8 (-0.7) | ok
+amb/amb_palace.ogg            59.4  -11.54  -26.57  0.00002    958 loop     0.22/0.35  -0.5 (+0.9) | ok
+amb/amb_wind.ogg              58.0   -5.88  -24.02  0.00001   1256 loop     0.22/0.10  +0.0 (-0.2) | ok
+amb/amb_city.ogg              59.4   -9.40  -24.55  0.00001   1049 loop     0.32/0.51  +1.6 (-0.6) | ok
+amb/amb_fire.ogg              53.5   -2.11  -24.62  0.00001   1167 loop     0.01/0.01  +0.9 (+1.2) | ok
+
+sfx: 57/57 present, peak -14.0..-3.0 dBFS, dur 0.05..6.54 s, max |dc| 0.00001, problems: none
+music LUFS -20.0..-16.8 (mean -17.9)   ambience LUFS -26.6..-23.7 (mean -24.6)   gap 6.7 dB
+missing: none

@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch8
+PROBE backdrop ruined_ferry t=4.23
+PROBE spawn elder x=901 onscreen=false fade=1.00 flash=0.00 t=4.23 bd=ruined_ferry kind=npc:npc_elder
+PROBE spawn zhu x=1350 onscreen=false fade=1.00 flash=0.00 t=4.23 bd=ruined_ferry kind=prop:zhu
+PROBE spawn wine x=1440 onscreen=false fade=1.00 flash=0.00 t=4.23 bd=ruined_ferry kind=prop:wine_jar
+PROBE spawn jingke x=136 onscreen=true fade=1.00 flash=0.00 t=4.23 bd=ruined_ferry kind=player
+PROBE backdrop s14 t=66.24
+PROBE spawn willow x=530 onscreen=true fade=1.00 flash=0.00 t=66.24 bd=s14 kind=prop:willow_branch
+PROBE spawn child x=839 onscreen=true fade=1.00 flash=0.00 t=66.24 bd=s14 kind=npc:npc_child
+PROBE spawn jingke x=221 onscreen=true fade=1.00 flash=0.00 t=66.24 bd=s14 kind=player
+PROBE end (duration)

@@ -1,0 +1,379 @@
+{
+ "id": "jingke",
+ "display_name": "荆轲",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  140,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 78,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设戒备_v02.png",
+ "animations": {
+  "idle": {
+   "file": "res://assets/松岸演武/jingke_idle.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "move": {
+   "file": "res://assets/美术素材/主角/jingke_walk.png",
+   "columns": 6,
+   "frames": 26,
+   "fps": 40.6,
+   "loop": true
+  },
+  "run": {
+   "file": "res://assets/美术素材/主角/jingke_run.png",
+   "columns": 5,
+   "frames": 14,
+   "fps": 24.0,
+   "loop": true
+  },
+  "light": {
+   "file": "res://assets/松岸演武/jingke_light.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "light2": {
+   "file": "res://assets/松岸演武/jingke_light2.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "heavy": {
+   "file": "res://assets/松岸演武/jingke_heavy.png",
+   "columns": 8,
+   "frames": 13,
+   "fps": 20,
+   "loop": false
+  },
+  "dash": {
+   "file": "res://assets/松岸演武/jingke_dash.png",
+   "columns": 8,
+   "frames": 5,
+   "fps": 16,
+   "loop": false
+  },
+  "guard": {
+   "file": "res://assets/松岸演武/jingke_guard.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 15,
+   "loop": false
+  },
+  "jump": {
+   "file": "v11_jump.png",
+   "columns": 6,
+   "frames": 29,
+   "fps": 10.0,
+   "loop": false,
+   "milliseconds": [
+    70,
+    45,
+    45,
+    50,
+    55,
+    40,
+    35,
+    35,
+    35,
+    35,
+    40,
+    45,
+    55,
+    55,
+    55,
+    40,
+    35,
+    35,
+    35,
+    35,
+    35,
+    40,
+    40,
+    50,
+    45,
+    45,
+    45,
+    50,
+    90
+   ]
+  },
+  "skill": {
+   "file": "res://assets/松岸演武/jingke_skill.png",
+   "columns": 8,
+   "frames": 14,
+   "fps": 24,
+   "loop": false
+  },
+  "hurt": {
+   "file": "res://assets/松岸演武/jingke_hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "idle_calm": {
+   "file": "res://assets/美术素材/主角/jingke_idle_calm.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 5,
+   "loop": true
+  },
+  "idle_carry": {
+   "file": "res://assets/美术素材/主角/jingke_idle_carry.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 5,
+   "loop": true
+  },
+  "move_carry": {
+   "file": "res://assets/美术素材/主角/jingke_walk_carry.png",
+   "columns": 6,
+   "frames": 26,
+   "fps": 40.6,
+   "loop": true
+  },
+  "idle_unarmed": {
+   "file": "idle_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    180,
+    160,
+    160,
+    180,
+    180,
+    160
+   ]
+  },
+  "move_unarmed": {
+   "file": "move_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    110,
+    100,
+    100,
+    110,
+    100,
+    100
+   ]
+  },
+  "idle_wounded": {
+   "file": "res://assets/美术素材/主角/jingke_wounded_idle.png",
+   "columns": 4,
+   "frames": 4,
+   "fps": 2.5,
+   "loop": true
+  },
+  "guard_unarmed": {
+   "file": "res://assets/characters/jingke_bare/guard.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 15,
+   "loop": false
+  },
+  "hurt_unarmed": {
+   "file": "res://assets/characters/jingke_bare/hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "move_wounded": {
+   "file": "res://assets/美术素材/主角/jingke_wounded_walk.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 7,
+   "loop": true
+  },
+  "idle_wounded_unarmed": {
+   "file": "res://assets/美术素材/主角/jingke_wounded_idle_unarmed.png",
+   "columns": 4,
+   "frames": 4,
+   "fps": 2.5,
+   "loop": true
+  },
+  "move_wounded_unarmed": {
+   "file": "res://assets/美术素材/主角/jingke_wounded_walk_unarmed.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 7,
+   "loop": true
+  },
+  "story_map_dagger": {
+   "file": "story_map_dagger_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    95,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_draw_dagger": {
+   "file": "story_draw_dagger_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    180,
+    145,
+    210,
+    65,
+    95,
+    320
+   ]
+  },
+  "story_retrieve_dagger": {
+   "file": "story_retrieve_dagger_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    95,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_bind_wound": {
+   "file": "story_bind_wound_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    95,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_pillar_sit": {
+   "file": "story_pillar_sit_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    95,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_fall": {
+   "file": "story_fall_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    50,
+    80,
+    100,
+    1100
+   ]
+  },
+  "idle_dagger": {
+   "file": "res://assets/characters/jingke/dagger/idle.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "light_dagger": {
+   "file": "res://assets/characters/jingke/dagger/light.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "light2_dagger": {
+   "file": "res://assets/characters/jingke/dagger/light2.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "heavy_dagger": {
+   "file": "res://assets/characters/jingke/dagger/heavy.png",
+   "columns": 8,
+   "frames": 13,
+   "fps": 20,
+   "loop": false
+  },
+  "dash_dagger": {
+   "file": "res://assets/characters/jingke/dagger/dash.png",
+   "columns": 8,
+   "frames": 5,
+   "fps": 16,
+   "loop": false
+  },
+  "guard_dagger": {
+   "file": "res://assets/characters/jingke/dagger/guard.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 15,
+   "loop": false
+  },
+  "jump_dagger": {
+   "file": "res://assets/characters/jingke/dagger/jump.png",
+   "columns": 8,
+   "frames": 12,
+   "fps": 20,
+   "loop": false
+  },
+  "skill_dagger": {
+   "file": "res://assets/characters/jingke/dagger/skill.png",
+   "columns": 8,
+   "frames": 14,
+   "fps": 24,
+   "loop": false
+  },
+  "hurt_dagger": {
+   "file": "res://assets/characters/jingke/dagger/hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "jump_air": {
+   "file": "res://assets/松岸演武/jingke_jump.png",
+   "columns": 8,
+   "frames": 12,
+   "fps": 20.0,
+   "loop": false
+  }
+ }
+}

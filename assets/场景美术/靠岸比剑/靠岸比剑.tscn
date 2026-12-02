@@ -1,0 +1,98 @@
+[gd_scene load_steps=20 format=3]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/001_天空.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/002_霞云.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/003_远山.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/004_近山.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/005_对岸树林.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/006_江面.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/007_朝霞水光.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/008_沙岸.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/009_船影.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/010_船.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/011_水边礁石.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/012_松下石坡.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/013_岸松.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/014_前景滩石.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/015_左岸芦苇.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/016_滩头草丛.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/017_松旁水草.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/018_沙岸草丛.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/靠岸比剑/019_右岸草丛.png" id="19"]
+[node name="靠岸比剑" type="Node2D"]
+texture_filter=1
+[node name="天空_1" type="Sprite2D" parent="."]
+position=Vector2(0,0)
+centered=false
+texture=ExtResource("1")
+[node name="霞云_2" type="Sprite2D" parent="."]
+position=Vector2(0,28)
+centered=false
+texture=ExtResource("2")
+[node name="远山_3" type="Sprite2D" parent="."]
+position=Vector2(0,270)
+centered=false
+texture=ExtResource("3")
+[node name="近山_4" type="Sprite2D" parent="."]
+position=Vector2(0,268)
+centered=false
+texture=ExtResource("4")
+[node name="对岸树林_5" type="Sprite2D" parent="."]
+position=Vector2(0,356)
+centered=false
+texture=ExtResource("5")
+[node name="江面_6" type="Sprite2D" parent="."]
+position=Vector2(0,430)
+centered=false
+texture=ExtResource("6")
+[node name="朝霞水光_7" type="Sprite2D" parent="."]
+position=Vector2(69,443)
+centered=false
+texture=ExtResource("7")
+[node name="沙岸_8" type="Sprite2D" parent="."]
+position=Vector2(767,493)
+centered=false
+texture=ExtResource("8")
+[node name="船影_9" type="Sprite2D" parent="."]
+position=Vector2(563,557)
+centered=false
+texture=ExtResource("9")
+[node name="船_10" type="Sprite2D" parent="."]
+position=Vector2(570,529)
+centered=false
+texture=ExtResource("10")
+[node name="水边礁石_11" type="Sprite2D" parent="."]
+position=Vector2(766,528)
+centered=false
+texture=ExtResource("11")
+[node name="松下石坡_12" type="Sprite2D" parent="."]
+position=Vector2(1666,362)
+centered=false
+texture=ExtResource("12")
+[node name="岸松_13" type="Sprite2D" parent="."]
+position=Vector2(1482,21)
+centered=false
+texture=ExtResource("13")
+[node name="前景滩石_14" type="Sprite2D" parent="."]
+position=Vector2(1270,607)
+centered=false
+texture=ExtResource("14")
+[node name="左岸芦苇_15" type="Sprite2D" parent="."]
+position=Vector2(0,582)
+centered=false
+texture=ExtResource("15")
+[node name="滩头草丛_16" type="Sprite2D" parent="."]
+position=Vector2(963,503)
+centered=false
+texture=ExtResource("16")
+[node name="松旁水草_17" type="Sprite2D" parent="."]
+position=Vector2(1597,465)
+centered=false
+texture=ExtResource("17")
+[node name="沙岸草丛_18" type="Sprite2D" parent="."]
+position=Vector2(1486,615)
+centered=false
+texture=ExtResource("18")
+[node name="右岸草丛_19" type="Sprite2D" parent="."]
+position=Vector2(1911,580)
+centered=false
+texture=ExtResource("19")

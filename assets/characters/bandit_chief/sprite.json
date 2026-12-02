@@ -1,0 +1,171 @@
+{
+ "id": "bandit_chief",
+ "display_name": "匪首",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  140,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 84,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_原设冷笑_v02.png",
+ "animations": {
+  "idle": {
+   "file": "v15_idle.png",
+   "columns": 4,
+   "frames": 4,
+   "fps": 3,
+   "loop": true
+  },
+  "move": {
+   "file": "v10_move.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    140,
+    130,
+    125,
+    105,
+    140,
+    130,
+    125,
+    105
+   ]
+  },
+  "run": {
+   "file": "v10_run.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    85,
+    85,
+    70,
+    80,
+    85,
+    85,
+    70,
+    80
+   ]
+  },
+  "light": {
+   "file": "v15_light.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 24,
+   "loop": false
+  },
+  "light2": {
+   "file": "v15_light2.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 24,
+   "loop": false
+  },
+  "heavy": {
+   "file": "v15_heavy.png",
+   "columns": 12,
+   "frames": 12,
+   "fps": 20,
+   "loop": false
+  },
+  "skill": {
+   "file": "v15_skill.png",
+   "columns": 14,
+   "frames": 14,
+   "fps": 24,
+   "loop": false
+  },
+  "dash": {
+   "file": "v15_dash.png",
+   "columns": 5,
+   "frames": 5,
+   "fps": 16,
+   "loop": false
+  },
+  "guard": {
+   "file": "v15_guard.png",
+   "columns": 3,
+   "frames": 3,
+   "fps": 15,
+   "loop": false
+  },
+  "jump": {
+   "file": "v15_jump.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 20,
+   "loop": false
+  },
+  "hurt": {
+   "file": "v15_hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "story_fall": {
+   "file": "v15_story_fall.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    50,
+    80,
+    100,
+    1100
+   ]
+  },
+  "kneel": {
+   "file": "v16_kneel.png",
+   "columns": 5,
+   "frames": 5,
+   "fps": 5,
+   "loop": false,
+   "milliseconds": [
+    160,
+    160,
+    260,
+    500,
+    400
+   ]
+  },
+  "v10_attack": {
+   "file": "v10_attack.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": false,
+   "milliseconds": [
+    160,
+    130,
+    160,
+    100,
+    60,
+    85,
+    115,
+    230
+   ]
+  }
+ },
+ "art": "v06:匪首",
+ "contact": {
+  "light": 3,
+  "light2": 3,
+  "heavy": 7,
+  "skill": 2,
+  "dash": 1,
+  "jump": 2
+ },
+ "art_walk": "v08:土匪头"
+}

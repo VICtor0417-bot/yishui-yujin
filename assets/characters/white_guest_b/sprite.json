@@ -1,0 +1,76 @@
+{
+ "id": "white_guest_b",
+ "display_name": "白衣宾客",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  140,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 78,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_原设凝望_v02.png",
+ "animations": {
+  "idle": {
+   "file": "v15_idle.png",
+   "columns": 1,
+   "frames": 1,
+   "fps": 4,
+   "loop": true
+  },
+  "move": {
+   "file": "v10_move.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    140,
+    130,
+    125,
+    105,
+    140,
+    130,
+    125,
+    105
+   ]
+  },
+  "story_fall": {
+   "file": "v15_story_fall.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    50,
+    80,
+    100,
+    1100
+   ]
+  },
+  "run": {
+   "file": "v10_run.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    85,
+    85,
+    70,
+    80,
+    85,
+    85,
+    70,
+    80
+   ]
+  }
+ },
+ "art": "v06:白衣宾客乙",
+ "art_walk": "v16:袍摆步态"
+}

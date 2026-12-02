@@ -1,0 +1,213 @@
+[gd_scene load_steps=43 format=3]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/001_阴云天空.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/002_远山.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/003_近山林麓.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/004_远楼西一.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/005_远楼西二.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/006_远楼中一.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/007_远楼中二.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/008_远楼东.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/009_城墙.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/010_关门城台.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/011_门内街景.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/012_城门门扇与内框.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/013_闸门木栅.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/014_正关门楼.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/015_西城楼.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/016_中城楼.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/017_东城楼.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/018_关道.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/019_临水石堤.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/020_护城河.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/021_篷车倒影.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/022_西旗倒影.png" id="22"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/023_右旗倒影.png" id="23"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/024_西侧景石.png" id="24"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/025_花树下景石.png" id="25"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/026_西麓灌木.png" id="26"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/027_白花树.png" id="27"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/028_城楼旁青树.png" id="28"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/029_路旁山石.png" id="29"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/030_山石间小树.png" id="30"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/031_店后青树.png" id="31"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/032_东侧树冠.png" id="32"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/033_关边铺屋.png" id="33"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/034_布篷摊架.png" id="34"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/035_捆扎货包.png" id="35"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/036_坛罐货架.png" id="36"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/037_店前货筐.png" id="37"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/038_木桩.png" id="38"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/039_西侧关旗.png" id="39"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/040_东侧关旗.png" id="40"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/041_篷车.png" id="41"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/秦境关口/042_车轮接地影.png" id="42"]
+[node name="秦境关口" type="Node2D"]
+texture_filter=1
+[node name="阴云天空_1" type="Sprite2D" parent="."]
+position=Vector2(0,0)
+centered=false
+texture=ExtResource("1")
+[node name="远山_2" type="Sprite2D" parent="."]
+position=Vector2(0,107)
+centered=false
+texture=ExtResource("2")
+[node name="近山林麓_3" type="Sprite2D" parent="."]
+position=Vector2(0,96)
+centered=false
+texture=ExtResource("3")
+[node name="远楼西一_4" type="Sprite2D" parent="."]
+position=Vector2(67,239)
+centered=false
+texture=ExtResource("4")
+[node name="远楼西二_5" type="Sprite2D" parent="."]
+position=Vector2(139,219)
+centered=false
+texture=ExtResource("5")
+[node name="远楼中一_6" type="Sprite2D" parent="."]
+position=Vector2(493,221)
+centered=false
+texture=ExtResource("6")
+[node name="远楼中二_7" type="Sprite2D" parent="."]
+position=Vector2(725,229)
+centered=false
+texture=ExtResource("7")
+[node name="远楼东_8" type="Sprite2D" parent="."]
+position=Vector2(2094,128)
+centered=false
+texture=ExtResource("8")
+[node name="城墙_9" type="Sprite2D" parent="."]
+position=Vector2(0,221)
+centered=false
+texture=ExtResource("9")
+[node name="关门城台_10" type="Sprite2D" parent="."]
+position=Vector2(1267,193)
+centered=false
+texture=ExtResource("10")
+[node name="门内街景_11" type="Sprite2D" parent="."]
+position=Vector2(1409,266)
+centered=false
+texture=ExtResource("11")
+[node name="城门门扇与内框_12" type="Sprite2D" parent="."]
+position=Vector2(1409,266)
+centered=false
+texture=ExtResource("12")
+[node name="闸门木栅_13" type="Sprite2D" parent="."]
+position=Vector2(1451,284)
+centered=false
+texture=ExtResource("13")
+[node name="正关门楼_14" type="Sprite2D" parent="."]
+position=Vector2(1319,60)
+centered=false
+texture=ExtResource("14")
+[node name="西城楼_15" type="Sprite2D" parent="."]
+position=Vector2(257,191)
+centered=false
+texture=ExtResource("15")
+[node name="中城楼_16" type="Sprite2D" parent="."]
+position=Vector2(1064,159)
+centered=false
+texture=ExtResource("16")
+[node name="东城楼_17" type="Sprite2D" parent="."]
+position=Vector2(1856,156)
+centered=false
+texture=ExtResource("17")
+[node name="关道_18" type="Sprite2D" parent="."]
+position=Vector2(0,489)
+centered=false
+texture=ExtResource("18")
+[node name="临水石堤_19" type="Sprite2D" parent="."]
+position=Vector2(0,523)
+centered=false
+texture=ExtResource("19")
+[node name="护城河_20" type="Sprite2D" parent="."]
+position=Vector2(0,578)
+centered=false
+texture=ExtResource("20")
+[node name="篷车倒影_21" type="Sprite2D" parent="."]
+position=Vector2(481,578)
+centered=false
+texture=ExtResource("21")
+[node name="西旗倒影_22" type="Sprite2D" parent="."]
+position=Vector2(1111,578)
+centered=false
+texture=ExtResource("22")
+[node name="右旗倒影_23" type="Sprite2D" parent="."]
+position=Vector2(1682,578)
+centered=false
+texture=ExtResource("23")
+[node name="西侧景石_24" type="Sprite2D" parent="."]
+position=Vector2(20,453)
+centered=false
+texture=ExtResource("24")
+[node name="花树下景石_25" type="Sprite2D" parent="."]
+position=Vector2(144,464)
+centered=false
+texture=ExtResource("25")
+[node name="西麓灌木_26" type="Sprite2D" parent="."]
+position=Vector2(8,399)
+centered=false
+texture=ExtResource("26")
+[node name="白花树_27" type="Sprite2D" parent="."]
+position=Vector2(135,366)
+centered=false
+texture=ExtResource("27")
+[node name="城楼旁青树_28" type="Sprite2D" parent="."]
+position=Vector2(355,380)
+centered=false
+texture=ExtResource("28")
+[node name="路旁山石_29" type="Sprite2D" parent="."]
+position=Vector2(845,441)
+centered=false
+texture=ExtResource("29")
+[node name="山石间小树_30" type="Sprite2D" parent="."]
+position=Vector2(845,377)
+centered=false
+texture=ExtResource("30")
+[node name="店后青树_31" type="Sprite2D" parent="."]
+position=Vector2(1792,333)
+centered=false
+texture=ExtResource("31")
+[node name="东侧树冠_32" type="Sprite2D" parent="."]
+position=Vector2(2064,266)
+centered=false
+texture=ExtResource("32")
+[node name="关边铺屋_33" type="Sprite2D" parent="."]
+position=Vector2(1868,324)
+centered=false
+texture=ExtResource("33")
+[node name="布篷摊架_34" type="Sprite2D" parent="."]
+position=Vector2(1780,391)
+centered=false
+texture=ExtResource("34")
+[node name="捆扎货包_35" type="Sprite2D" parent="."]
+position=Vector2(1878,456)
+centered=false
+texture=ExtResource("35")
+[node name="坛罐货架_36" type="Sprite2D" parent="."]
+position=Vector2(1804,450)
+centered=false
+texture=ExtResource("36")
+[node name="店前货筐_37" type="Sprite2D" parent="."]
+position=Vector2(2009,454)
+centered=false
+texture=ExtResource("37")
+[node name="木桩_38" type="Sprite2D" parent="."]
+position=Vector2(1738,414)
+centered=false
+texture=ExtResource("38")
+[node name="西侧关旗_39" type="Sprite2D" parent="."]
+position=Vector2(1115,275)
+centered=false
+texture=ExtResource("39")
+[node name="东侧关旗_40" type="Sprite2D" parent="."]
+position=Vector2(1682,275)
+centered=false
+texture=ExtResource("40")
+[node name="篷车_41" type="Sprite2D" parent="."]
+position=Vector2(486,406)
+centered=false
+texture=ExtResource("41")
+[node name="车轮接地影_42" type="Sprite2D" parent="."]
+position=Vector2(479,504)
+centered=false
+texture=ExtResource("42")

@@ -1,0 +1,568 @@
+{
+  "佩剑郎中": {
+    "default": "res://assets/dialogue_portraits/佩剑郎中/2026-11-28_佩剑郎中_原设巡视_v02.png",
+    "expressions": {
+      "凝神听令": "res://assets/dialogue_portraits/佩剑郎中/2026-11-28_佩剑郎中_凝神听令_v02.png",
+      "原设巡视": "res://assets/dialogue_portraits/佩剑郎中/2026-11-28_佩剑郎中_原设巡视_v02.png",
+      "警觉": "res://assets/dialogue_portraits/佩剑郎中/2026-11-28_佩剑郎中_警觉_v02.png",
+      "起疑": "res://assets/dialogue_portraits/佩剑郎中/2026-11-28_佩剑郎中_起疑_v02.png"
+    }
+  },
+  "关吏": {
+    "default": "res://assets/dialogue_portraits/关吏/2026-11-28_关吏_原设验牒_v02.png",
+    "expressions": {
+      "不耐催问": "res://assets/dialogue_portraits/关吏/2026-11-28_关吏_不耐催问_v02.png",
+      "原设验牒": "res://assets/dialogue_portraits/关吏/2026-11-28_关吏_原设验牒_v02.png",
+      "审慎怀疑": "res://assets/dialogue_portraits/关吏/2026-11-28_关吏_审慎怀疑_v02.png",
+      "验毕准行": "res://assets/dialogue_portraits/关吏/2026-11-28_关吏_验毕准行_v02.png"
+    }
+  },
+  "农夫": {
+    "default": "res://assets/dialogue_portraits/农夫/2026-11-28_农夫_原设忧田_v02.png",
+    "expressions": {
+      "丰收浅笑": "res://assets/dialogue_portraits/农夫/2026-11-28_农夫_丰收浅笑_v02.png",
+      "低声叹息": "res://assets/dialogue_portraits/农夫/2026-11-28_农夫_低声叹息_v02.png",
+      "原设忧田": "res://assets/dialogue_portraits/农夫/2026-11-28_农夫_原设忧田_v02.png",
+      "念及战事的忧虑": "res://assets/dialogue_portraits/农夫/2026-11-28_农夫_念及战事的忧虑_v02.png"
+    }
+  },
+  "匪首": {
+    "default": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_原设冷笑_v02.png",
+    "expressions": {
+      "佯作凶狠": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_佯作凶狠_v02.png",
+      "原设冷笑": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_原设冷笑_v02.png",
+      "咆哮叫阵": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_咆哮叫阵_v02.png",
+      "得赦感激": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_得赦感激_v02.png",
+      "提及邯郸时悲痛": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_提及邯郸时悲痛_v02.png",
+      "败势惊惶": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_败势惊惶_v02.png",
+      "贪看箱匣": "res://assets/dialogue_portraits/匪首/2026-11-28_匪首_贪看箱匣_v02.png"
+    }
+  },
+  "卫士": {
+    "default": "res://assets/dialogue_portraits/卫士/2026-11-28_卫士_原设守殿_v02.png",
+    "expressions": {
+      "原设守殿": "res://assets/dialogue_portraits/卫士/2026-11-28_卫士_原设守殿_v02.png",
+      "听变警觉": "res://assets/dialogue_portraits/卫士/2026-11-28_卫士_听变警觉_v02.png",
+      "谨慎审视": "res://assets/dialogue_portraits/卫士/2026-11-28_卫士_谨慎审视_v02.png",
+      "追失愕然": "res://assets/dialogue_portraits/卫士/2026-11-28_卫士_追失愕然_v02.png"
+    }
+  },
+  "卫尉": {
+    "default": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_原设发令_v02.png",
+    "expressions": {
+      "倔强忍痛": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_倔强忍痛_v02.png",
+      "剑脱手的震动": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_剑脱手的震动_v02.png",
+      "厉声下令": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_厉声下令_v02.png",
+      "原设发令": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_原设发令_v02.png",
+      "受宽赦的怔然": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_受宽赦的怔然_v02.png",
+      "咬牙再起": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_咬牙再起_v02.png",
+      "失衡惊愕": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_失衡惊愕_v02.png",
+      "看见劲敌": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_看见劲敌_v02.png",
+      "自陈失守之责": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_自陈失守之责_v02.png",
+      "默然低头": "res://assets/dialogue_portraits/卫尉/2026-11-28_卫尉_默然低头_v02.png"
+    }
+  },
+  "商贩": {
+    "default": "res://assets/dialogue_portraits/商贩/2026-11-28_商贩_原设招呼_v02.png",
+    "expressions": {
+      "原设招呼": "res://assets/dialogue_portraits/商贩/2026-11-28_商贩_原设招呼_v02.png",
+      "忧心市乱": "res://assets/dialogue_portraits/商贩/2026-11-28_商贩_忧心市乱_v02.png",
+      "掂量犹疑": "res://assets/dialogue_portraits/商贩/2026-11-28_商贩_掂量犹疑_v02.png",
+      "热络招呼": "res://assets/dialogue_portraits/商贩/2026-11-28_商贩_热络招呼_v02.png"
+    }
+  },
+  "太史公": {
+    "default": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_原设秉笔沉思_v02.png",
+    "expressions": {
+      "原设秉笔沉思": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_原设秉笔沉思_v02.png",
+      "合卷叹惋": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_合卷叹惋_v02.png",
+      "执笔感慨": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_执笔感慨_v02.png",
+      "考证沉思": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_考证沉思_v02.png"
+    }
+  },
+  "太子丹": {
+    "default": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+    "expressions": {
+      "原设郑重托付": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+      "强忍离愁": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_强忍离愁_v02.png",
+      "忧国难眠": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_忧国难眠_v02.png",
+      "焦急催行": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_焦急催行_v02.png"
+    }
+  },
+  "妇人": {
+    "default": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_原设惜别_v02.png",
+    "expressions": {
+      "原设惜别": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_原设惜别_v02.png",
+      "忍泪祝行": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_忍泪祝行_v02.png",
+      "念起亡夫": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_念起亡夫_v02.png",
+      "望子微笑": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_望子微笑_v02.png"
+    }
+  },
+  "孩童": {
+    "default": "res://assets/dialogue_portraits/孩童/2026-11-28_孩童_原设仰首问话_v02.png",
+    "expressions": {
+      "不解蹙眉": "res://assets/dialogue_portraits/孩童/2026-11-28_孩童_不解蹙眉_v02.png",
+      "依依惜别": "res://assets/dialogue_portraits/孩童/2026-11-28_孩童_依依惜别_v02.png",
+      "原设仰首问话": "res://assets/dialogue_portraits/孩童/2026-11-28_孩童_原设仰首问话_v02.png",
+      "期待瞪眼": "res://assets/dialogue_portraits/孩童/2026-11-28_孩童_期待瞪眼_v02.png"
+    }
+  },
+  "宫中侍从": {
+    "default": "res://assets/dialogue_portraits/宫中侍从/2026-11-28_宫中侍从_原设垂目候命_v02.png",
+    "expressions": {
+      "原设垂目候命": "res://assets/dialogue_portraits/宫中侍从/2026-11-28_宫中侍从_原设垂目候命_v02.png",
+      "受惊": "res://assets/dialogue_portraits/宫中侍从/2026-11-28_宫中侍从_受惊_v02.png",
+      "垂目恭敬": "res://assets/dialogue_portraits/宫中侍从/2026-11-28_宫中侍从_垂目恭敬_v02.png",
+      "屏息窥看": "res://assets/dialogue_portraits/宫中侍从/2026-11-28_宫中侍从_屏息窥看_v02.png"
+    }
+  },
+  "山匪": {
+    "default": "res://assets/dialogue_portraits/山匪/2026-11-28_山匪_原设拦路_v02.png",
+    "expressions": {
+      "前路警惕": "res://assets/dialogue_portraits/山匪/2026-11-28_山匪_前路警惕_v02.png",
+      "原设拦路": "res://assets/dialogue_portraits/山匪/2026-11-28_山匪_原设拦路_v02.png",
+      "心虚": "res://assets/dialogue_portraits/山匪/2026-11-28_山匪_心虚_v02.png",
+      "讥笑": "res://assets/dialogue_portraits/山匪/2026-11-28_山匪_讥笑_v02.png"
+    }
+  },
+  "御医夏无且": {
+    "default": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_原设凝神察伤_v02.png",
+    "expressions": {
+      "决定相助": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_决定相助_v02.png",
+      "凝神诊视": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_凝神诊视_v02.png",
+      "原设凝神察伤": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_原设凝神察伤_v02.png",
+      "见伤不忍": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_见伤不忍_v02.png"
+    }
+  },
+  "执戈郎中": {
+    "default": "res://assets/dialogue_portraits/执戈郎中/2026-11-28_执戈郎中_原设警戒_v02.png",
+    "expressions": {
+      "原设警戒": "res://assets/dialogue_portraits/执戈郎中/2026-11-28_执戈郎中_原设警戒_v02.png",
+      "奉命喝止": "res://assets/dialogue_portraits/执戈郎中/2026-11-28_执戈郎中_奉命喝止_v02.png",
+      "当值肃然": "res://assets/dialogue_portraits/执戈郎中/2026-11-28_执戈郎中_当值肃然_v02.png",
+      "惊闻殿变": "res://assets/dialogue_portraits/执戈郎中/2026-11-28_执戈郎中_惊闻殿变_v02.png"
+    }
+  },
+  "执矛秦卒": {
+    "default": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_原设守门_v02.png",
+    "expressions": {
+      "军令急迫": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_军令急迫_v02.png",
+      "冷眼盘问": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_冷眼盘问_v02.png",
+      "原设守门": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_原设守门_v02.png",
+      "惊见伤者": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_惊见伤者_v02.png"
+    }
+  },
+  "披麻送行者": {
+    "default": "res://assets/dialogue_portraits/披麻送行者/2026-11-28_披麻送行者_原设低眉_v02.png",
+    "expressions": {
+      "原设低眉": "res://assets/dialogue_portraits/披麻送行者/2026-11-28_披麻送行者_原设低眉_v02.png",
+      "悲中宽慰": "res://assets/dialogue_portraits/披麻送行者/2026-11-28_披麻送行者_悲中宽慰_v02.png",
+      "沉默等待": "res://assets/dialogue_portraits/披麻送行者/2026-11-28_披麻送行者_沉默等待_v02.png",
+      "难抑哀色": "res://assets/dialogue_portraits/披麻送行者/2026-11-28_披麻送行者_难抑哀色_v02.png"
+    }
+  },
+  "持枪山匪": {
+    "default": "res://assets/dialogue_portraits/持枪山匪/2026-11-28_持枪山匪_原设窥路_v02.png",
+    "expressions": {
+      "原设窥路": "res://assets/dialogue_portraits/持枪山匪/2026-11-28_持枪山匪_原设窥路_v02.png",
+      "急躁催促": "res://assets/dialogue_portraits/持枪山匪/2026-11-28_持枪山匪_急躁催促_v02.png",
+      "怯意": "res://assets/dialogue_portraits/持枪山匪/2026-11-28_持枪山匪_怯意_v02.png",
+      "窥伺窃笑": "res://assets/dialogue_portraits/持枪山匪/2026-11-28_持枪山匪_窥伺窃笑_v02.png"
+    }
+  },
+  "持盾秦卒": {
+    "default": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_原设列阵_v02.png",
+    "expressions": {
+      "专注警戒": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_专注警戒_v02.png",
+      "原设列阵": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_原设列阵_v02.png",
+      "屏息等待": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_屏息等待_v02.png",
+      "阵中慌张": "res://assets/dialogue_portraits/持盾秦卒/2026-11-28_持盾秦卒_阵中慌张_v02.png"
+    }
+  },
+  "樊於期": {
+    "default": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_原设决意_v02.png",
+    "expressions": {
+      "原设决意": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_原设决意_v02.png",
+      "平静告别": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_平静告别_v02.png",
+      "慷慨决意": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_慷慨决意_v02.png",
+      "闻讯悲愤": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_闻讯悲愤_v02.png"
+    }
+  },
+  "田光": {
+    "default": "res://assets/dialogue_portraits/田光/2026-11-28_田光_原设荐贤_v02.png",
+    "expressions": {
+      "原设荐贤": "res://assets/dialogue_portraits/田光/2026-11-28_田光_原设荐贤_v02.png",
+      "慨然承诺": "res://assets/dialogue_portraits/田光/2026-11-28_田光_慨然承诺_v02.png",
+      "权衡决心": "res://assets/dialogue_portraits/田光/2026-11-28_田光_权衡决心_v02.png",
+      "沉思": "res://assets/dialogue_portraits/田光/2026-11-28_田光_沉思_v02.png"
+    }
+  },
+  "白衣宾客丙": {
+    "default": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_原设回首_v02.png",
+    "expressions": {
+      "原设回首": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_原设回首_v02.png",
+      "掩饰泪意": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_掩饰泪意_v02.png",
+      "敬慕": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_敬慕_v02.png",
+      "欲言又止": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_欲言又止_v02.png"
+    }
+  },
+  "白衣宾客乙": {
+    "default": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_原设凝望_v02.png",
+    "expressions": {
+      "低头伤怀": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_低头伤怀_v02.png",
+      "原设凝望": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_原设凝望_v02.png",
+      "念及故人": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_念及故人_v02.png",
+      "温声劝酒": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_温声劝酒_v02.png"
+    }
+  },
+  "白衣宾客甲": {
+    "default": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+    "expressions": {
+      "原设揖别": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+      "含泪念辞": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_含泪念辞_v02.png",
+      "持重肃然": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_持重肃然_v02.png",
+      "蹙眉难言": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_蹙眉难言_v02.png"
+    }
+  },
+  "秦军刀兵": {
+    "default": "res://assets/dialogue_portraits/秦军刀兵/2026-11-28_秦军刀兵_军容肃整_v02.png",
+    "expressions": {
+      "军容肃整": "res://assets/dialogue_portraits/秦军刀兵/2026-11-28_秦军刀兵_军容肃整_v02.png",
+      "审视来路": "res://assets/dialogue_portraits/秦军刀兵/2026-11-28_秦军刀兵_审视来路_v02.png",
+      "见敌吃惊": "res://assets/dialogue_portraits/秦军刀兵/2026-11-28_秦军刀兵_见敌吃惊_v02.png"
+    }
+  },
+  "秦军剑士": {
+    "default": "res://assets/dialogue_portraits/秦军剑士/2026-11-28_秦军剑士_原设肃立_v02.png",
+    "expressions": {
+      "原设肃立": "res://assets/dialogue_portraits/秦军剑士/2026-11-28_秦军剑士_原设肃立_v02.png",
+      "平静审视": "res://assets/dialogue_portraits/秦军剑士/2026-11-28_秦军剑士_平静审视_v02.png",
+      "戒备": "res://assets/dialogue_portraits/秦军剑士/2026-11-28_秦军剑士_戒备_v02.png",
+      "肃声叱止": "res://assets/dialogue_portraits/秦军剑士/2026-11-28_秦军剑士_肃声叱止_v02.png"
+    }
+  },
+  "秦军戟士": {
+    "default": "res://assets/dialogue_portraits/秦军戟士/2026-11-28_秦军戟士_原设戒备_v02.png",
+    "expressions": {
+      "原设戒备": "res://assets/dialogue_portraits/秦军戟士/2026-11-28_秦军戟士_原设戒备_v02.png",
+      "吃惊": "res://assets/dialogue_portraits/秦军戟士/2026-11-28_秦军戟士_吃惊_v02.png",
+      "接令警觉": "res://assets/dialogue_portraits/秦军戟士/2026-11-28_秦军戟士_接令警觉_v02.png",
+      "锐眼审视": "res://assets/dialogue_portraits/秦军戟士/2026-11-28_秦军戟士_锐眼审视_v02.png"
+    }
+  },
+  "秦军棍兵": {
+    "default": "res://assets/dialogue_portraits/秦军棍兵/2026-11-28_秦军棍兵_勉强镇定_v02.png",
+    "expressions": {
+      "勉强镇定": "res://assets/dialogue_portraits/秦军棍兵/2026-11-28_秦军棍兵_勉强镇定_v02.png",
+      "皱眉盘问": "res://assets/dialogue_portraits/秦军棍兵/2026-11-28_秦军棍兵_皱眉盘问_v02.png",
+      "紧张侧听": "res://assets/dialogue_portraits/秦军棍兵/2026-11-28_秦军棍兵_紧张侧听_v02.png"
+    }
+  },
+  "秦廷文吏": {
+    "default": "res://assets/dialogue_portraits/秦廷文吏/2026-11-28_秦廷文吏_原设敛袖_v02.png",
+    "expressions": {
+      "原设敛袖": "res://assets/dialogue_portraits/秦廷文吏/2026-11-28_秦廷文吏_原设敛袖_v02.png",
+      "心有疑虑": "res://assets/dialogue_portraits/秦廷文吏/2026-11-28_秦廷文吏_心有疑虑_v02.png",
+      "故作镇定": "res://assets/dialogue_portraits/秦廷文吏/2026-11-28_秦廷文吏_故作镇定_v02.png",
+      "殿上惊疑": "res://assets/dialogue_portraits/秦廷文吏/2026-11-28_秦廷文吏_殿上惊疑_v02.png"
+    }
+  },
+  "秦廷群臣代表": {
+    "default": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_原设惊顾_v02.png",
+    "expressions": {
+      "原设惊顾": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_原设惊顾_v02.png",
+      "听到异响时惊疑": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_听到异响时惊疑_v02.png",
+      "惶恐失语": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_惶恐失语_v02.png",
+      "肃然": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_肃然_v02.png"
+    }
+  },
+  "秦弩手": {
+    "default": "res://assets/dialogue_portraits/秦弩手/2026-11-28_秦弩手_原设屏息_v02.png",
+    "expressions": {
+      "原设屏息": "res://assets/dialogue_portraits/秦弩手/2026-11-28_秦弩手_原设屏息_v02.png",
+      "奉令急迫": "res://assets/dialogue_portraits/秦弩手/2026-11-28_秦弩手_奉令急迫_v02.png",
+      "屏息瞄视": "res://assets/dialogue_portraits/秦弩手/2026-11-28_秦弩手_屏息瞄视_v02.png",
+      "错愕迟疑": "res://assets/dialogue_portraits/秦弩手/2026-11-28_秦弩手_错愕迟疑_v02.png"
+    }
+  },
+  "秦王": {
+    "default": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_原设压怒审视_v02.png",
+    "expressions": {
+      "仓促失措": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_仓促失措_v02.png",
+      "俯视余悸": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_俯视余悸_v02.png",
+      "决意拔剑": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_决意拔剑_v02.png",
+      "冷眼探问": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_冷眼探问_v02.png",
+      "冷笑逼问": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_冷笑逼问_v02.png",
+      "劫后余怒": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_劫后余怒_v02.png",
+      "原设压怒审视": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_原设压怒审视_v02.png",
+      "审视来使": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_审视来使_v02.png",
+      "强压怒意": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_强压怒意_v02.png",
+      "见图中异物时惊愕": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_见图中异物时惊愕_v02.png"
+    }
+  },
+  "秦舞阳": {
+    "default": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设候行_v02.png",
+    "expressions": {
+      "原设会心": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设会心_v02.png",
+      "原设候行": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设候行_v02.png",
+      "原设廷前变色": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设廷前变色_v02.png",
+      "原设念家": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设念家_v02.png",
+      "夸口扬眉": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_夸口扬眉_v02.png",
+      "忍痛释然": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_忍痛释然_v02.png",
+      "望友担忧": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_望友担忧_v02.png",
+      "殿前失色": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_殿前失色_v02.png",
+      "比剑得意": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_比剑得意_v02.png",
+      "舟中思家": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_舟中思家_v02.png"
+    }
+  },
+  "缟衣送行者": {
+    "default": "res://assets/dialogue_portraits/缟衣送行者/2026-11-28_缟衣送行者_原设默送_v02.png",
+    "expressions": {
+      "原设默送": "res://assets/dialogue_portraits/缟衣送行者/2026-11-28_缟衣送行者_原设默送_v02.png",
+      "强忍哽咽": "res://assets/dialogue_portraits/缟衣送行者/2026-11-28_缟衣送行者_强忍哽咽_v02.png",
+      "红眼含泪": "res://assets/dialogue_portraits/缟衣送行者/2026-11-28_缟衣送行者_红眼含泪_v02.png",
+      "肃穆听曲": "res://assets/dialogue_portraits/缟衣送行者/2026-11-28_缟衣送行者_肃穆听曲_v02.png"
+    }
+  },
+  "老妇人": {
+    "default": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_原设渡口盼归_v02.png",
+    "expressions": {
+      "原设渡口盼归": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_原设渡口盼归_v02.png",
+      "强作宽慰": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_强作宽慰_v02.png",
+      "忧心等待": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_忧心等待_v02.png",
+      "望见来人": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_望见来人_v02.png"
+    }
+  },
+  "老者": {
+    "default": "res://assets/dialogue_portraits/老者/2026-11-28_老者_原设叮嘱_v02.png",
+    "expressions": {
+      "原设叮嘱": "res://assets/dialogue_portraits/老者/2026-11-28_老者_原设叮嘱_v02.png",
+      "眯眼辨声": "res://assets/dialogue_portraits/老者/2026-11-28_老者_眯眼辨声_v02.png",
+      "苦笑劝留": "res://assets/dialogue_portraits/老者/2026-11-28_老者_苦笑劝留_v02.png",
+      "认出旧人": "res://assets/dialogue_portraits/老者/2026-11-28_老者_认出旧人_v02.png"
+    }
+  },
+  "船夫": {
+    "default": "res://assets/dialogue_portraits/船夫/2026-11-28_船夫_原设回望渡口_v02.png",
+    "expressions": {
+      "估量风势": "res://assets/dialogue_portraits/船夫/2026-11-28_船夫_估量风势_v02.png",
+      "原设回望渡口": "res://assets/dialogue_portraits/船夫/2026-11-28_船夫_原设回望渡口_v02.png",
+      "怅望离舟": "res://assets/dialogue_portraits/船夫/2026-11-28_船夫_怅望离舟_v02.png",
+      "招呼来客": "res://assets/dialogue_portraits/船夫/2026-11-28_船夫_招呼来客_v02.png"
+    }
+  },
+  "荆轲": {
+    "default": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设戒备_v02.png",
+    "expressions": {
+      "伤后强撑": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_伤后强撑_v02.png",
+      "原设倾听": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设倾听_v02.png",
+      "原设归燕悲恸": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设归燕悲恸_v02.png",
+      "原设忍痛": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设忍痛_v02.png",
+      "原设戒备": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设戒备_v02.png",
+      "听故人死讯后的哀恸": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_听故人死讯后的哀恸_v02.png",
+      "渡前平静": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_渡前平静_v02.png",
+      "献图时凝神": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_献图时凝神_v02.png",
+      "赴秦决意": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_赴秦决意_v02.png",
+      "面对催促的愤然": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_面对催促的愤然_v02.png",
+      "倚柱而笑": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_倚柱而笑_v16.png"
+    }
+  },
+  "蒙嘉": {
+    "default": "res://assets/dialogue_portraits/蒙嘉/2026-11-28_蒙嘉_原设含笑引见_v02.png",
+    "expressions": {
+      "原设含笑引见": "res://assets/dialogue_portraits/蒙嘉/2026-11-28_蒙嘉_原设含笑引见_v02.png",
+      "揣度王意": "res://assets/dialogue_portraits/蒙嘉/2026-11-28_蒙嘉_揣度王意_v02.png",
+      "殿变惊惶": "res://assets/dialogue_portraits/蒙嘉/2026-11-28_蒙嘉_殿变惊惶_v02.png",
+      "迎客含笑": "res://assets/dialogue_portraits/蒙嘉/2026-11-28_蒙嘉_迎客含笑_v02.png"
+    }
+  },
+  "谒者": {
+    "default": "res://assets/dialogue_portraits/谒者/2026-11-28_谒者_原设宣召_v02.png",
+    "expressions": {
+      "催促戒备": "res://assets/dialogue_portraits/谒者/2026-11-28_谒者_催促戒备_v02.png",
+      "原设宣召": "res://assets/dialogue_portraits/谒者/2026-11-28_谒者_原设宣召_v02.png",
+      "变故惊愕": "res://assets/dialogue_portraits/谒者/2026-11-28_谒者_变故惊愕_v02.png",
+      "郑重宣读": "res://assets/dialogue_portraits/谒者/2026-11-28_谒者_郑重宣读_v02.png"
+    }
+  },
+  "邯郸妇人": {
+    "default": "res://assets/dialogue_portraits/邯郸妇人/2026-11-28_邯郸妇人_原设巷中指路_v02.png",
+    "expressions": {
+      "决意相助": "res://assets/dialogue_portraits/邯郸妇人/2026-11-28_邯郸妇人_决意相助_v02.png",
+      "原设巷中指路": "res://assets/dialogue_portraits/邯郸妇人/2026-11-28_邯郸妇人_原设巷中指路_v02.png",
+      "听闻赵地时悲切": "res://assets/dialogue_portraits/邯郸妇人/2026-11-28_邯郸妇人_听闻赵地时悲切_v02.png",
+      "试探来者": "res://assets/dialogue_portraits/邯郸妇人/2026-11-28_邯郸妇人_试探来者_v02.png"
+    }
+  },
+  "郎中令": {
+    "default": "res://assets/dialogue_portraits/郎中令/2026-11-28_郎中令_原设喝止_v02.png",
+    "expressions": {
+      "严厉审视": "res://assets/dialogue_portraits/郎中令/2026-11-28_郎中令_严厉审视_v02.png",
+      "原设喝止": "res://assets/dialogue_portraits/郎中令/2026-11-28_郎中令_原设喝止_v02.png",
+      "威压群卫": "res://assets/dialogue_portraits/郎中令/2026-11-28_郎中令_威压群卫_v02.png",
+      "惊怒交集": "res://assets/dialogue_portraits/郎中令/2026-11-28_郎中令_惊怒交集_v02.png"
+    }
+  },
+  "高渐离": {
+    "default": "res://assets/dialogue_portraits/高渐离/2026-11-28_高渐离_原设侧耳听筑_v02.png",
+    "expressions": {
+      "与剑客惜别": "res://assets/dialogue_portraits/高渐离/2026-11-28_高渐离_与剑客惜别_v02.png",
+      "原设侧耳听筑": "res://assets/dialogue_portraits/高渐离/2026-11-28_高渐离_原设侧耳听筑_v02.png",
+      "曲终含泪": "res://assets/dialogue_portraits/高渐离/2026-11-28_高渐离_曲终含泪_v02.png",
+      "见故人而笑": "res://assets/dialogue_portraits/高渐离/2026-11-28_高渐离_见故人而笑_v02.png"
+    }
+  },
+  "燕丹": {
+    "default": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+    "expressions": {
+      "原设郑重托付": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+      "强忍离愁": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_强忍离愁_v02.png",
+      "忧国难眠": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_忧国难眠_v02.png",
+      "焦急催行": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_焦急催行_v02.png"
+    }
+  },
+  "太子": {
+    "default": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+    "expressions": {
+      "原设郑重托付": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_原设郑重托付_v02.png",
+      "强忍离愁": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_强忍离愁_v02.png",
+      "忧国难眠": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_忧国难眠_v02.png",
+      "焦急催行": "res://assets/dialogue_portraits/太子丹/2026-11-28_太子丹_焦急催行_v02.png"
+    }
+  },
+  "嬴政": {
+    "default": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_原设压怒审视_v02.png",
+    "expressions": {
+      "仓促失措": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_仓促失措_v02.png",
+      "俯视余悸": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_俯视余悸_v02.png",
+      "决意拔剑": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_决意拔剑_v02.png",
+      "冷眼探问": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_冷眼探问_v02.png",
+      "冷笑逼问": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_冷笑逼问_v02.png",
+      "劫后余怒": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_劫后余怒_v02.png",
+      "原设压怒审视": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_原设压怒审视_v02.png",
+      "审视来使": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_审视来使_v02.png",
+      "强压怒意": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_强压怒意_v02.png",
+      "见图中异物时惊愕": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_见图中异物时惊愕_v02.png"
+    }
+  },
+  "荆卿": {
+    "default": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设戒备_v02.png",
+    "expressions": {
+      "伤后强撑": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_伤后强撑_v02.png",
+      "原设倾听": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设倾听_v02.png",
+      "原设归燕悲恸": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设归燕悲恸_v02.png",
+      "原设忍痛": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设忍痛_v02.png",
+      "原设戒备": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_原设戒备_v02.png",
+      "听故人死讯后的哀恸": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_听故人死讯后的哀恸_v02.png",
+      "渡前平静": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_渡前平静_v02.png",
+      "献图时凝神": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_献图时凝神_v02.png",
+      "赴秦决意": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_赴秦决意_v02.png",
+      "面对催促的愤然": "res://assets/dialogue_portraits/荆轲/2026-11-28_荆轲_面对催促的愤然_v02.png"
+    }
+  },
+  "樊于期": {
+    "default": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_原设决意_v02.png",
+    "expressions": {
+      "原设决意": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_原设决意_v02.png",
+      "平静告别": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_平静告别_v02.png",
+      "慷慨决意": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_慷慨决意_v02.png",
+      "闻讯悲愤": "res://assets/dialogue_portraits/樊於期/2026-11-28_樊於期_闻讯悲愤_v02.png"
+    }
+  },
+  "夏无且": {
+    "default": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_原设凝神察伤_v02.png",
+    "expressions": {
+      "决定相助": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_决定相助_v02.png",
+      "凝神诊视": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_凝神诊视_v02.png",
+      "原设凝神察伤": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_原设凝神察伤_v02.png",
+      "见伤不忍": "res://assets/dialogue_portraits/御医夏无且/2026-11-28_御医夏无且_见伤不忍_v02.png"
+    }
+  },
+  "宾客": {
+    "default": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+    "expressions": {
+      "原设揖别": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+      "含泪念辞": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_含泪念辞_v02.png",
+      "持重肃然": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_持重肃然_v02.png",
+      "蹙眉难言": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_蹙眉难言_v02.png"
+    }
+  },
+  "宾客甲": {
+    "default": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+    "expressions": {
+      "原设揖别": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_原设揖别_v02.png",
+      "含泪念辞": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_含泪念辞_v02.png",
+      "持重肃然": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_持重肃然_v02.png",
+      "蹙眉难言": "res://assets/dialogue_portraits/白衣宾客甲/2026-11-28_白衣宾客甲_蹙眉难言_v02.png"
+    }
+  },
+  "宾客乙": {
+    "default": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_原设凝望_v02.png",
+    "expressions": {
+      "低头伤怀": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_低头伤怀_v02.png",
+      "原设凝望": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_原设凝望_v02.png",
+      "念及故人": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_念及故人_v02.png",
+      "温声劝酒": "res://assets/dialogue_portraits/白衣宾客乙/2026-11-28_白衣宾客乙_温声劝酒_v02.png"
+    }
+  },
+  "宾客丙": {
+    "default": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_原设回首_v02.png",
+    "expressions": {
+      "原设回首": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_原设回首_v02.png",
+      "掩饰泪意": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_掩饰泪意_v02.png",
+      "敬慕": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_敬慕_v02.png",
+      "欲言又止": "res://assets/dialogue_portraits/白衣宾客丙/2026-11-28_白衣宾客丙_欲言又止_v02.png"
+    }
+  },
+  "乡亲": {
+    "default": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_原设惜别_v02.png",
+    "expressions": {
+      "原设惜别": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_原设惜别_v02.png",
+      "忍泪祝行": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_忍泪祝行_v02.png",
+      "念起亡夫": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_念起亡夫_v02.png",
+      "望子微笑": "res://assets/dialogue_portraits/妇人/2026-11-28_妇人_望子微笑_v02.png"
+    }
+  },
+  "群臣": {
+    "default": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_原设惊顾_v02.png",
+    "expressions": {
+      "原设惊顾": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_原设惊顾_v02.png",
+      "听到异响时惊疑": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_听到异响时惊疑_v02.png",
+      "惶恐失语": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_惶恐失语_v02.png",
+      "肃然": "res://assets/dialogue_portraits/秦廷群臣代表/2026-11-28_秦廷群臣代表_肃然_v02.png"
+    }
+  },
+  "秦兵": {
+    "default": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_原设守门_v02.png",
+    "expressions": {
+      "军令急迫": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_军令急迫_v02.png",
+      "冷眼盘问": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_冷眼盘问_v02.png",
+      "原设守门": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_原设守门_v02.png",
+      "惊见伤者": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_惊见伤者_v02.png"
+    }
+  },
+  "舞阳": {
+    "default": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设候行_v02.png",
+    "expressions": {
+      "原设会心": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设会心_v02.png",
+      "原设候行": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设候行_v02.png",
+      "原设廷前变色": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设廷前变色_v02.png",
+      "原设念家": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设念家_v02.png",
+      "夸口扬眉": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_夸口扬眉_v02.png",
+      "忍痛释然": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_忍痛释然_v02.png",
+      "望友担忧": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_望友担忧_v02.png",
+      "殿前失色": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_殿前失色_v02.png",
+      "比剑得意": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_比剑得意_v02.png",
+      "舟中思家": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_舟中思家_v02.png"
+    }
+  },
+  "太史令": {
+    "default": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_原设秉笔沉思_v02.png",
+    "expressions": {
+      "原设秉笔沉思": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_原设秉笔沉思_v02.png",
+      "合卷叹惋": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_合卷叹惋_v02.png",
+      "执笔感慨": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_执笔感慨_v02.png",
+      "考证沉思": "res://assets/dialogue_portraits/太史公/2026-11-28_太史公_考证沉思_v02.png"
+    }
+  }
+}

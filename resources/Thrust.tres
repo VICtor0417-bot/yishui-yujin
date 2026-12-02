@@ -1,9 +1,0 @@
-[gd_resource type="Resource" script_class="AttackData" load_steps=2 format=3]
-[ext_resource type="Script" path="res://scripts/AttackData.gd" id="1"]
-[resource]
-script=ExtResource("1")
-windup=0.34
-reach=205.0
-damage=20.0
-pressure=25.0
-recovery=0.26

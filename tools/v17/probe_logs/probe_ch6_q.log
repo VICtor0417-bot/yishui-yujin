@@ -1,0 +1,36 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch6
+PROBE backdrop s12 t=1.89
+PROBE spawn pillar x=1899 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=prop:bronze_pillar
+PROBE spawn pillar_far x=2317 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=prop:bronze_pillar
+PROBE spawn king x=2369 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=enemy:qin_king
+PROBE spawn xiawuju x=2030 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:xia_wuju
+PROBE spawn m1 x=855 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_official
+PROBE spawn m2 x=1038 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_official_b
+PROBE spawn m3 x=1299 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_official
+PROBE spawn m4 x=1481 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_official_b
+PROBE spawn m5 x=2186 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_official
+PROBE spawn gd1 x=281 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_guard
+PROBE spawn gd2 x=437 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:npc_qin_guard_b
+PROBE spawn headbox x=1729 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=prop:head_box
+PROBE spawn mapfloor x=1769 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=prop:map_scroll_open_nodagger
+PROBE spawn jingke x=1690 onscreen=true fade=1.00 flash=0.00 t=1.89 bd=s12 kind=player
+PROBE spawn wuyang x=1116 onscreen=false fade=1.00 flash=0.00 t=1.89 bd=s12 kind=npc:qinwuyang
+PROBE spawn bag x=2108 onscreen=true fade=0.00 flash=0.85 t=46.50 bd=s12 kind=prop:medicine_bag
+PROBE spawn fly x=2113 onscreen=true fade=0.00 flash=0.00 t=76.41 bd=s12 kind=prop:dagger
+PROBE backdrop s13 t=90.34
+PROBE spawn pillar x=1377 onscreen=true fade=1.00 flash=0.00 t=90.34 bd=s13 kind=prop:bronze_pillar
+PROBE spawn stuck x=1390 onscreen=true fade=1.00 flash=0.00 t=90.34 bd=s13 kind=prop:dagger
+PROBE spawn king x=1935 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:qin_king
+PROBE spawn xiawuju x=2113 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:xia_wuju
+PROBE spawn m1 x=2291 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_official_b
+PROBE spawn m2 x=2443 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_official
+PROBE spawn g1 x=781 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_guard
+PROBE spawn g2 x=1022 onscreen=true fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_guard_b
+PROBE spawn ambush x=527 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:qin_sword
+PROBE spawn g3 x=1732 onscreen=true fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_guard
+PROBE spawn g4 x=2138 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:npc_qin_guard_b
+PROBE spawn wuyang x=616 onscreen=false fade=1.00 flash=0.00 t=90.34 bd=s13 kind=npc:qinwuyang
+PROBE spawn jingke x=1314 onscreen=true fade=1.00 flash=0.00 t=90.34 bd=s13 kind=player
+PROBE end (duration)

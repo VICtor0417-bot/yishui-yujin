@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start prologue
+PROBE backdrop s13 t=1.91
+PROBE spawn pillar x=1377 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=prop:bronze_pillar
+PROBE spawn stuck x=1390 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=prop:dagger
+PROBE spawn king x=1935 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:qin_king
+PROBE spawn g1 x=869 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard
+PROBE spawn g2 x=1022 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard_b
+PROBE spawn g3 x=1732 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard
+PROBE spawn g4 x=2138 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard_b
+PROBE spawn jingke x=1314 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=player
+PROBE backdrop yan_ferry t=17.58
+PROBE spawn jingke x=218 onscreen=true fade=1.00 flash=0.00 t=17.58 bd=yan_ferry kind=player
+PROBE spawn tian x=1273 onscreen=true fade=0.00 flash=0.00 t=28.94 bd=yan_ferry kind=npc:npc_elder
+PROBE spawn dan x=1351 onscreen=true fade=0.00 flash=0.00 t=32.35 bd=yan_ferry kind=npc:prince_dan

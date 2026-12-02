@@ -1,0 +1,513 @@
+[
+  {
+    "char": "npc_attendant",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 196,
+    "art_synced": true
+  },
+  {
+    "char": "npc_attendant",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 700,
+    "art_synced": true
+  },
+  {
+    "char": "npc_attendant",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1085,
+    "art_synced": true
+  },
+  {
+    "char": "npc_boatman",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 338,
+    "art_synced": true
+  },
+  {
+    "char": "npc_boatman",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 788,
+    "art_synced": true
+  },
+  {
+    "char": "npc_boatman",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1222,
+    "art_synced": true
+  },
+  {
+    "char": "npc_child",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 157,
+    "art_synced": true
+  },
+  {
+    "char": "npc_child",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 812,
+    "art_synced": true
+  },
+  {
+    "char": "npc_child",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 802,
+    "art_synced": true
+  },
+  {
+    "char": "npc_elder",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 237,
+    "art_synced": true
+  },
+  {
+    "char": "npc_elder",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1076,
+    "art_synced": true
+  },
+  {
+    "char": "npc_elder",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1100,
+    "art_synced": true
+  },
+  {
+    "char": "npc_farmer",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 283,
+    "art_synced": true
+  },
+  {
+    "char": "npc_farmer",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 760,
+    "art_synced": true
+  },
+  {
+    "char": "npc_farmer",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1299,
+    "art_synced": true
+  },
+  {
+    "char": "npc_merchant",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 193,
+    "art_synced": true
+  },
+  {
+    "char": "npc_merchant",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 920,
+    "art_synced": true
+  },
+  {
+    "char": "npc_merchant",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1089,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 181,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 872,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1171,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner_b",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 170,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner_b",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 872,
+    "art_synced": true
+  },
+  {
+    "char": "npc_mourner_b",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1026,
+    "art_synced": true
+  },
+  {
+    "char": "npc_old_woman",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 215,
+    "art_synced": true
+  },
+  {
+    "char": "npc_old_woman",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1060,
+    "art_synced": true
+  },
+  {
+    "char": "npc_old_woman",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 970,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 220,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1096,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1322,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard_b",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 278,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard_b",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1404,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_guard_b",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1292,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 199,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 772,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1175,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official_b",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 193,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official_b",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1020,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_official_b",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1120,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 229,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1076,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1398,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier_b",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 244,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier_b",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1044,
+    "art_synced": true
+  },
+  {
+    "char": "npc_qin_soldier_b",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1283,
+    "art_synced": true
+  },
+  {
+    "char": "npc_woman",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 179,
+    "art_synced": true
+  },
+  {
+    "char": "npc_woman",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1372,
+    "art_synced": true
+  },
+  {
+    "char": "npc_woman",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1236,
+    "art_synced": true
+  },
+  {
+    "char": "prince_dan",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 197,
+    "art_synced": true
+  },
+  {
+    "char": "prince_dan",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1092,
+    "art_synced": true
+  },
+  {
+    "char": "prince_dan",
+    "file": "v15_guard.png",
+    "frames": 1,
+    "outline_px": 266,
+    "art_synced": true
+  },
+  {
+    "char": "prince_dan",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1263,
+    "art_synced": true
+  },
+  {
+    "char": "gao_jianli",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 213,
+    "art_synced": true
+  },
+  {
+    "char": "gao_jianli",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 717,
+    "art_synced": true
+  },
+  {
+    "char": "gao_jianli",
+    "file": "v15_skill.png",
+    "frames": 6,
+    "outline_px": 1385,
+    "art_synced": true
+  },
+  {
+    "char": "gao_jianli",
+    "file": "v15_guard.png",
+    "frames": 1,
+    "outline_px": 265,
+    "art_synced": true
+  },
+  {
+    "char": "gao_jianli",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1168,
+    "art_synced": true
+  },
+  {
+    "char": "meng_jia",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 182,
+    "art_synced": true
+  },
+  {
+    "char": "meng_jia",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 1024,
+    "art_synced": true
+  },
+  {
+    "char": "meng_jia",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1111,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_a",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 203,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_a",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 956,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_a",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1273,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_b",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 184,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_b",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 700,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_b",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1260,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_c",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 183,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_c",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 952,
+    "art_synced": true
+  },
+  {
+    "char": "white_guest_c",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1133,
+    "art_synced": true
+  },
+  {
+    "char": "xia_wuju",
+    "file": "v15_idle.png",
+    "frames": 1,
+    "outline_px": 192,
+    "art_synced": true
+  },
+  {
+    "char": "xia_wuju",
+    "file": "v15_move.png",
+    "frames": 4,
+    "outline_px": 900,
+    "art_synced": true
+  },
+  {
+    "char": "xia_wuju",
+    "file": "v15_light.png",
+    "frames": 8,
+    "outline_px": 2110,
+    "art_synced": true
+  },
+  {
+    "char": "xia_wuju",
+    "file": "v15_story_fall.png",
+    "frames": 6,
+    "outline_px": 1225,
+    "art_synced": true
+  }
+]

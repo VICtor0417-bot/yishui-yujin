@@ -1,0 +1,223 @@
+{
+ "id": "qinwuyang",
+ "display_name": "秦舞阳",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  150,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 76,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/秦舞阳/2026-11-28_秦舞阳_原设候行_v02.png",
+ "animations": {
+  "idle": {
+   "file": "res://assets/松岸演武/qinwuyang_idle.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "move": {
+   "file": "res://assets/美术素材/主角/qinwuyang_walk.png",
+   "columns": 6,
+   "frames": 26,
+   "fps": 37.0,
+   "loop": true
+  },
+  "light": {
+   "file": "light_facing_v14.png",
+   "columns": 8,
+   "frames": 10,
+   "fps": 24,
+   "loop": false
+  },
+  "heavy": {
+   "file": "res://assets/松岸演武/qinwuyang_heavy.png",
+   "columns": 8,
+   "frames": 14,
+   "fps": 20,
+   "loop": false
+  },
+  "dash": {
+   "file": "res://assets/松岸演武/qinwuyang_dash.png",
+   "columns": 8,
+   "start": 4,
+   "frames": 4,
+   "fps": 14,
+   "loop": false
+  },
+  "guard": {
+   "file": "guard_facing_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 15,
+   "loop": false
+  },
+  "jump": {
+   "file": "v11_jump.png",
+   "columns": 6,
+   "frames": 29,
+   "fps": 10.0,
+   "loop": false,
+   "milliseconds": [
+    70,
+    45,
+    45,
+    50,
+    55,
+    40,
+    35,
+    35,
+    35,
+    35,
+    40,
+    45,
+    55,
+    55,
+    55,
+    40,
+    35,
+    35,
+    35,
+    35,
+    35,
+    40,
+    40,
+    50,
+    45,
+    45,
+    45,
+    50,
+    90
+   ]
+  },
+  "skill": {
+   "file": "res://assets/松岸演武/qinwuyang_skill.png",
+   "columns": 8,
+   "frames": 16,
+   "fps": 24,
+   "loop": false
+  },
+  "hurt": {
+   "file": "res://assets/松岸演武/qinwuyang_hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "run": {
+   "file": "res://assets/美术素材/主角/qinwuyang_run.png",
+   "columns": 5,
+   "frames": 15,
+   "fps": 23.7,
+   "loop": true
+  },
+  "idle_calm": {
+   "file": "res://assets/美术素材/主角/qinwuyang_idle_calm.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 5,
+   "loop": true
+  },
+  "idle_carry": {
+   "file": "res://assets/美术素材/主角/qinwuyang_idle_carry.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 5,
+   "loop": true
+  },
+  "move_carry": {
+   "file": "res://assets/美术素材/主角/qinwuyang_walk_carry.png",
+   "columns": 6,
+   "frames": 26,
+   "fps": 37.0,
+   "loop": true
+  },
+  "idle_unarmed": {
+   "file": "idle_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    180,
+    160,
+    160,
+    180,
+    180,
+    160
+   ]
+  },
+  "move_unarmed": {
+   "file": "move_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    110,
+    100,
+    100,
+    110,
+    100,
+    100
+   ]
+  },
+  "story_box_charge": {
+   "file": "story_box_charge_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    95,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_tremble": {
+   "file": "story_tremble_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    130,
+    110,
+    90,
+    100,
+    140,
+    350
+   ]
+  },
+  "story_fall": {
+   "file": "story_fall_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    50,
+    80,
+    100,
+    1100
+   ]
+  },
+  "jump_air": {
+   "file": "res://assets/松岸演武/qinwuyang_jump.png",
+   "columns": 8,
+   "frames": 14,
+   "fps": 20.0,
+   "loop": false
+  }
+ }
+}

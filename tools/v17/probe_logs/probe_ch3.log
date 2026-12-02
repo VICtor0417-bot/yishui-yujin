@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch3
+PROBE backdrop s06 t=1.90
+PROBE spawn jingke x=1109 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s06 kind=player
+PROBE spawn wuyang x=1498 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s06 kind=spar:qinwuyang
+PROBE spawn boatman x=550 onscreen=false fade=1.00 flash=0.00 t=1.90 bd=s06 kind=npc:npc_boatman
+PROBE spawn headbox x=671 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s06 kind=prop:head_box
+PROBE spawn mapbox x=720 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s06 kind=prop:map_box
+PROBE end (duration)
+WARNING: 10 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 5 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

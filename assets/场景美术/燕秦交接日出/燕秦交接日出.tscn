@@ -1,0 +1,268 @@
+[gd_scene load_steps=54 format=3]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/001_暮色天空.png" id="1"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/002_夕阳与光晕.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/003_霞云 01.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/004_霞云 02.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/005_霞云 03.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/006_霞云 04.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/007_霞云 05.png" id="7"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/008_霞云 06.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/009_霞云 07.png" id="9"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/010_霞云 08.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/011_霞云 09.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/012_霞云 10.png" id="12"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/013_霞云 11.png" id="13"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/014_西侧远岭.png" id="14"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/015_东侧远岭.png" id="15"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/016_西侧中景.png" id="16"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/017_东侧中景.png" id="17"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/018_山口金岭.png" id="18"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/019_赭红山群.png" id="19"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/020_东岸青峰.png" id="20"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/021_西峰与峭壁.png" id="21"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/022_中央主峰.png" id="22"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/023_滩岸.png" id="23"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/024_远汀苇丛 01.png" id="24"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/025_远汀苇丛 02.png" id="25"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/026_远汀苇丛 03.png" id="26"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/027_远汀苇丛 04.png" id="27"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/028_远汀苇丛 05.png" id="28"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/029_远汀苇丛 06.png" id="29"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/030_远汀苇丛 07.png" id="30"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/031_远汀苇丛 08.png" id="31"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/032_远汀苇丛 09.png" id="32"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/033_远汀苇丛 10.png" id="33"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/034_远汀苇丛 11.png" id="34"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/035_远汀苇丛 12.png" id="35"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/036_远汀苇丛 13.png" id="36"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/037_远汀苇丛 14.png" id="37"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/038_远汀苇丛 15.png" id="38"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/039_水色.png" id="39"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/040_倒影 · 霞光与夕阳.png" id="40"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/041_倒影 · 云影.png" id="41"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/042_倒影 · 群山.png" id="42"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/043_倒影 · 枯苇滩.png" id="43"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/044_粼光与碎金.png" id="44"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/045_篙尖细浪.png" id="45"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/046_舟影.png" id="46"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/047_木舟.png" id="47"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/048_近岸苇丛 03.png" id="48"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/049_近岸苇丛 04.png" id="49"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/050_近岸苇丛 05.png" id="50"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/051_近岸苇丛 06.png" id="51"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/052_近岸苇丛 07.png" id="52"]
+[ext_resource type="Texture2D" path="res://assets/场景美术/燕秦交接日出/053_近岸苇丛 08.png" id="53"]
+[node name="燕秦交接日出" type="Node2D"]
+texture_filter=1
+[node name="暮色天空_1" type="Sprite2D" parent="."]
+position=Vector2(0,0)
+centered=false
+texture=ExtResource("1")
+[node name="夕阳与光晕_2" type="Sprite2D" parent="."]
+position=Vector2(335,73)
+centered=false
+texture=ExtResource("2")
+[node name="霞云 01_3" type="Sprite2D" parent="."]
+position=Vector2(0,9)
+centered=false
+texture=ExtResource("3")
+[node name="霞云 02_4" type="Sprite2D" parent="."]
+position=Vector2(94,30)
+centered=false
+texture=ExtResource("4")
+[node name="霞云 03_5" type="Sprite2D" parent="."]
+position=Vector2(195,13)
+centered=false
+texture=ExtResource("5")
+[node name="霞云 04_6" type="Sprite2D" parent="."]
+position=Vector2(296,54)
+centered=false
+texture=ExtResource("6")
+[node name="霞云 05_7" type="Sprite2D" parent="."]
+position=Vector2(388,34)
+centered=false
+texture=ExtResource("7")
+[node name="霞云 06_8" type="Sprite2D" parent="."]
+position=Vector2(513,18)
+centered=false
+texture=ExtResource("8")
+[node name="霞云 07_9" type="Sprite2D" parent="."]
+position=Vector2(593,13)
+centered=false
+texture=ExtResource("9")
+[node name="霞云 08_10" type="Sprite2D" parent="."]
+position=Vector2(0,74)
+centered=false
+texture=ExtResource("10")
+[node name="霞云 09_11" type="Sprite2D" parent="."]
+position=Vector2(153,72)
+centered=false
+texture=ExtResource("11")
+[node name="霞云 10_12" type="Sprite2D" parent="."]
+position=Vector2(479,73)
+centered=false
+texture=ExtResource("12")
+[node name="霞云 11_13" type="Sprite2D" parent="."]
+position=Vector2(609,76)
+centered=false
+texture=ExtResource("13")
+[node name="西侧远岭_14" type="Sprite2D" parent="."]
+position=Vector2(0,77)
+centered=false
+texture=ExtResource("14")
+[node name="东侧远岭_15" type="Sprite2D" parent="."]
+position=Vector2(490,78)
+centered=false
+texture=ExtResource("15")
+[node name="西侧中景_16" type="Sprite2D" parent="."]
+position=Vector2(0,85)
+centered=false
+texture=ExtResource("16")
+[node name="东侧中景_17" type="Sprite2D" parent="."]
+position=Vector2(482,91)
+centered=false
+texture=ExtResource("17")
+[node name="山口金岭_18" type="Sprite2D" parent="."]
+position=Vector2(334,89)
+centered=false
+texture=ExtResource("18")
+[node name="赭红山群_19" type="Sprite2D" parent="."]
+position=Vector2(395,63)
+centered=false
+texture=ExtResource("19")
+[node name="东岸青峰_20" type="Sprite2D" parent="."]
+position=Vector2(509,88)
+centered=false
+texture=ExtResource("20")
+[node name="西峰与峭壁_21" type="Sprite2D" parent="."]
+position=Vector2(177,69)
+centered=false
+texture=ExtResource("21")
+[node name="中央主峰_22" type="Sprite2D" parent="."]
+position=Vector2(250,39)
+centered=false
+texture=ExtResource("22")
+[node name="滩岸_23" type="Sprite2D" parent="."]
+position=Vector2(0,140)
+centered=false
+texture=ExtResource("23")
+[node name="远汀苇丛 01_24" type="Sprite2D" parent="."]
+position=Vector2(0,125)
+centered=false
+texture=ExtResource("24")
+[node name="远汀苇丛 02_25" type="Sprite2D" parent="."]
+position=Vector2(22,126)
+centered=false
+texture=ExtResource("25")
+[node name="远汀苇丛 03_26" type="Sprite2D" parent="."]
+position=Vector2(71,129)
+centered=false
+texture=ExtResource("26")
+[node name="远汀苇丛 04_27" type="Sprite2D" parent="."]
+position=Vector2(132,126)
+centered=false
+texture=ExtResource("27")
+[node name="远汀苇丛 05_28" type="Sprite2D" parent="."]
+position=Vector2(185,124)
+centered=false
+texture=ExtResource("28")
+[node name="远汀苇丛 06_29" type="Sprite2D" parent="."]
+position=Vector2(252,129)
+centered=false
+texture=ExtResource("29")
+[node name="远汀苇丛 07_30" type="Sprite2D" parent="."]
+position=Vector2(304,132)
+centered=false
+texture=ExtResource("30")
+[node name="远汀苇丛 08_31" type="Sprite2D" parent="."]
+position=Vector2(353,136)
+centered=false
+texture=ExtResource("31")
+[node name="远汀苇丛 09_32" type="Sprite2D" parent="."]
+position=Vector2(391,135)
+centered=false
+texture=ExtResource("32")
+[node name="远汀苇丛 10_33" type="Sprite2D" parent="."]
+position=Vector2(428,129)
+centered=false
+texture=ExtResource("33")
+[node name="远汀苇丛 11_34" type="Sprite2D" parent="."]
+position=Vector2(477,125)
+centered=false
+texture=ExtResource("34")
+[node name="远汀苇丛 12_35" type="Sprite2D" parent="."]
+position=Vector2(539,129)
+centered=false
+texture=ExtResource("35")
+[node name="远汀苇丛 13_36" type="Sprite2D" parent="."]
+position=Vector2(594,124)
+centered=false
+texture=ExtResource("36")
+[node name="远汀苇丛 14_37" type="Sprite2D" parent="."]
+position=Vector2(655,125)
+centered=false
+texture=ExtResource("37")
+[node name="远汀苇丛 15_38" type="Sprite2D" parent="."]
+position=Vector2(696,130)
+centered=false
+texture=ExtResource("38")
+[node name="水色_39" type="Sprite2D" parent="."]
+position=Vector2(0,144)
+centered=false
+texture=ExtResource("39")
+[node name="倒影 · 霞光与夕阳_40" type="Sprite2D" parent="."]
+position=Vector2(0,144)
+centered=false
+texture=ExtResource("40")
+[node name="倒影 · 云影_41" type="Sprite2D" parent="."]
+position=Vector2(0,180)
+centered=false
+texture=ExtResource("41")
+[node name="倒影 · 群山_42" type="Sprite2D" parent="."]
+position=Vector2(0,144)
+centered=false
+texture=ExtResource("42")
+[node name="倒影 · 枯苇滩_43" type="Sprite2D" parent="."]
+position=Vector2(0,144)
+centered=false
+texture=ExtResource("43")
+[node name="粼光与碎金_44" type="Sprite2D" parent="."]
+position=Vector2(1,146)
+centered=false
+texture=ExtResource("44")
+[node name="篙尖细浪_45" type="Sprite2D" parent="."]
+position=Vector2(349,168)
+centered=false
+texture=ExtResource("45")
+[node name="舟影_46" type="Sprite2D" parent="."]
+position=Vector2(368,173)
+centered=false
+texture=ExtResource("46")
+[node name="木舟_47" type="Sprite2D" parent="."]
+position=Vector2(369,167)
+centered=false
+texture=ExtResource("47")
+[node name="近岸苇丛 03_48" type="Sprite2D" parent="."]
+position=Vector2(85,207)
+centered=false
+texture=ExtResource("48")
+[node name="近岸苇丛 04_49" type="Sprite2D" parent="."]
+position=Vector2(136,230)
+centered=false
+texture=ExtResource("49")
+[node name="近岸苇丛 05_50" type="Sprite2D" parent="."]
+position=Vector2(550,219)
+centered=false
+texture=ExtResource("50")
+[node name="近岸苇丛 06_51" type="Sprite2D" parent="."]
+position=Vector2(576,203)
+centered=false
+texture=ExtResource("51")
+[node name="近岸苇丛 07_52" type="Sprite2D" parent="."]
+position=Vector2(618,181)
+centered=false
+texture=ExtResource("52")
+[node name="近岸苇丛 08_53" type="Sprite2D" parent="."]
+position=Vector2(662,156)
+centered=false
+texture=ExtResource("53")

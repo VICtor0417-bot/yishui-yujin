@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch2
+PROBE backdrop s03 t=1.92
+PROBE spawn boatman x=428 onscreen=true fade=1.00 flash=0.00 t=1.92 bd=s03 kind=npc:npc_boatman
+PROBE spawn headbox x=464 onscreen=true fade=1.00 flash=0.00 t=1.92 bd=s03 kind=prop:head_box
+PROBE spawn wuyang x=495 onscreen=true fade=1.00 flash=0.00 t=1.92 bd=s03 kind=npc:qinwuyang
+PROBE spawn jingke x=551 onscreen=true fade=1.00 flash=0.00 t=1.92 bd=s03 kind=player
+PROBE backdrop s04 t=21.28
+PROBE spawn boatman x=1671 onscreen=true fade=1.00 flash=0.00 t=21.28 bd=s04 kind=npc:npc_boatman
+PROBE spawn wuyang x=1733 onscreen=true fade=1.00 flash=0.00 t=21.28 bd=s04 kind=npc:qinwuyang
+PROBE spawn jingke x=1785 onscreen=false fade=1.00 flash=0.00 t=21.28 bd=s04 kind=player
+PROBE backdrop s05 t=29.40
+PROBE spawn boatman x=994 onscreen=true fade=1.00 flash=0.00 t=29.40 bd=s05 kind=npc:npc_boatman
+PROBE spawn headbox x=1030 onscreen=true fade=1.00 flash=0.00 t=29.40 bd=s05 kind=prop:head_box
+PROBE spawn wuyang x=1062 onscreen=true fade=1.00 flash=0.00 t=29.40 bd=s05 kind=npc:qinwuyang
+PROBE spawn jingke x=1119 onscreen=true fade=1.00 flash=0.00 t=29.40 bd=s05 kind=player

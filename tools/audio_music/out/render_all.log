@@ -1,0 +1,24 @@
+﻿lament           83.4s 1 pk  -8.36 rms -23.21 lufs -19.97 dc 0.00000 clip 0 0.72MB | start  -94.0 end  -74.8 dBFS  [92s]
+tension          79.7s 1 pk  -0.92 rms -20.79 lufs -19.15 dc 0.00001 clip 0 0.98MB | start  -21.0 end  -74.3 dBFS  [99s]
+battle          116.4s L pk  -1.69 rms -19.54 lufs -17.04 dc 0.00004 clip 0 2.02MB | seam rms +1.31 spec 9.41 (mid -0.73 6.02) jump 0.0056/0.1209  [144s]
+escape          113.7s L pk  -1.94 rms -19.39 lufs -17.04 dc 0.00003 clip 0 1.92MB | seam rms +0.80 spec 3.98 (mid -1.71 5.32) jump 0.0084/0.0865  [173s]
+journey         114.3s L pk  -4.51 rms -20.60 lufs -17.99 dc 0.00000 clip 0 1.81MB | seam rms -3.44 spec 7.79 (mid -6.71 11.59) jump 0.0030/0.0603  [185s]
+boss_king       111.3s L pk  -2.67 rms -19.01 lufs -16.83 dc 0.00002 clip 0 1.89MB | seam rms -0.96 spec 3.12 (mid -0.65 7.02) jump 0.0064/0.0858  [189s]
+return          125.2s L pk  -4.45 rms -20.58 lufs -18.49 dc 0.00000 clip 0 1.41MB | seam rms -11.93 spec 4.85 (mid -14.47 10.59) jump 0.0006/0.0275  [202s]
+qin_palace      120.0s L pk  -1.14 rms -20.42 lufs -18.04 dc 0.00002 clip 0 1.34MB | seam rms -7.96 spec 15.79 (mid -6.81 5.47) jump 0.0035/0.0325  [203s]
+ending          139.5s 1 pk  -1.29 rms -20.84 lufs -17.51 dc 0.00000 clip 0 1.82MB | start  -31.0 end  -75.0 dBFS  [221s]
+  lament       xun ����������ˮ�� (����)           7/7  E4 G4 F#4 E4 C4 D4 A3
+  lament       xun MOTIF, unfinished      12/12  E4 A4 G4 E4 D4 E4 C4 D4 A3 C4 D4 A3
+  battle       dizi MOTIF b41-44          14/14  E5 A5 G5 E5 D5 E5 C5 D5 A4 C5 D5 E5 G5 A5
+  escape       erhu run b9-16             45/45  D5 F5 G5 F5 D5 C5 D5 A4 C5 D5 F5 G5 A5 G5 A5 G5 F5 D5 F5 D5 C5 A4 C5 D5 D5 F5 G5 F5 D5 C5 D5 A5 G5 F5 G5 D5 C5 D5 C5 A4 G4 A4 C5 A4 D4
+  escape       dizi MOTIF (falling) b57-60 14/14  A5 D6 C6 A5 G5 A5 F5 G5 D5 F5 G5 A5 C6 D5
+  journey      dizi tune A b5-12          33/33  D5 E5 G5 A5 G5 E5 D5 B4 D5 B4 D5 E5 G5 E5 D5 A4 D5 E5 G5 A5 B5 A5 G5 E5 D5 E5 G5 E5 D5 B4 A4 B4 D5
+  journey      xiao MOTIF b21-24 (E��)     14/14  B4 E5 D5 B4 A4 B4 G4 A4 E4 G4 A4 B4 D5 E5
+  boss_king    dizi MOTIF b17-20 (B��)     14/14  F#5 B5 A5 F#5 E5 F#5 D5 E5 B4 D5 E5 F#5 A5 B5
+  boss_king    dizi MOTIF b49-52 over PALACE 14/14  F#5 B5 A5 F#5 E5 F#5 D5 E5 B4 D5 E5 F#5 A5 B5
+  return       xiao phrase 1 (holes) b5-8 7/7  A4 F4 D4 F4 G4 F4 D4
+  return       xiao contour, falling b17-20 11/11  D4 A4 D4 C4 D4 A3 D4 F4 G4 A4 D4
+  ending       xiao MOTIF b5-8            14/14  E5 A5 G5 E5 D5 E5 C5 D5 A4 C5 D5 E5 G5 A5
+  ending       voice ��ˮ�� (����) b13-14      7/7  E4 G4 F#4 E4 C4 D4 A3
+  ending       dizi MOTIF b19-22 (D��)     14/14  A5 D6 C6 A5 G5 A5 F5 G5 D5 F5 G5 A5 C6 D6
+  ending       dizi MOTIF b23-26 home     14/14  E5 A5 G5 E5 D5 E5 C5 D5 A4 C5 D5 E5 G5 A5

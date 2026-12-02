@@ -1,0 +1,48 @@
+{
+  "id": "npc_old_woman",
+  "display_name": "老妇",
+  "frame_size": [
+    96,
+    120
+  ],
+  "anchor": [
+    48,
+    110
+  ],
+  "scale": 1.55,
+  "head_height": 71,
+  "filter": "nearest",
+  "portrait": "res://assets/dialogue_portraits/老妇人/2026-11-28_老妇人_原设渡口盼归_v02.png",
+  "source": "tools/sprites/build_npcs_v2.py",
+  "animations": {
+    "idle": {
+      "file": "res://assets/美术素材/人物_NPC/npc_old_woman/idle.png",
+      "columns": 6,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "move": {
+      "file": "res://assets/美术素材/人物_NPC/npc_old_woman/walk.png",
+      "columns": 8,
+      "frames": 8,
+      "fps": 9,
+      "loop": true
+    },
+    "story_fall": {
+      "file": "story_fall_v14.png",
+      "columns": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "milliseconds": [
+        110,
+        60,
+        50,
+        80,
+        100,
+        1100
+      ]
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+ "id": "qin_king",
+ "display_name": "秦王",
+ "frame_size": [
+  288,
+  144
+ ],
+ "anchor": [
+  140,
+  126
+ ],
+ "scale": 1.55,
+ "head_height": 96,
+ "filter": "nearest",
+ "portrait": "res://assets/dialogue_portraits/秦王/2026-11-28_秦王_原设压怒审视_v02.png",
+ "base": "jingke",
+ "animations": {
+  "idle": {
+   "file": "idle.png",
+   "columns": 8,
+   "frames": 8,
+   "fps": 8,
+   "loop": true
+  },
+  "move": {
+   "file": "v10_move.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    140,
+    130,
+    125,
+    105,
+    140,
+    130,
+    125,
+    105
+   ]
+  },
+  "run": {
+   "file": "v10_run.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": true,
+   "milliseconds": [
+    85,
+    85,
+    70,
+    80,
+    85,
+    85,
+    70,
+    80
+   ]
+  },
+  "light": {
+   "file": "light.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "light2": {
+   "file": "light2.png",
+   "columns": 8,
+   "frames": 9,
+   "fps": 24,
+   "loop": false
+  },
+  "heavy": {
+   "file": "heavy.png",
+   "columns": 8,
+   "frames": 13,
+   "fps": 20,
+   "loop": false
+  },
+  "dash": {
+   "file": "dash.png",
+   "columns": 8,
+   "frames": 5,
+   "fps": 16,
+   "loop": false
+  },
+  "guard": {
+   "file": "guard.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 15,
+   "loop": false
+  },
+  "jump": {
+   "file": "jump.png",
+   "columns": 8,
+   "frames": 12,
+   "fps": 20,
+   "loop": false
+  },
+  "skill": {
+   "file": "skill.png",
+   "columns": 8,
+   "frames": 14,
+   "fps": 24,
+   "loop": false
+  },
+  "hurt": {
+   "file": "hurt.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 18,
+   "loop": false
+  },
+  "idle_calm": {
+   "file": "idle_calm.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 5,
+   "loop": true
+  },
+  "story_draw_back": {
+   "file": "story_draw_back_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    180,
+    145,
+    210,
+    65,
+    95,
+    320
+   ]
+  },
+  "story_draw_blocked": {
+   "file": "story_draw_blocked_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    170,
+    105,
+    90,
+    125,
+    120,
+    190
+   ]
+  },
+  "story_pillar": {
+   "file": "2026-11-28_秦王_环柱避让合成_v04.png",
+   "frames": 6,
+   "columns": 6,
+   "fps": 7,
+   "loop": false
+  },
+  "story_fall": {
+   "file": "story_fall_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    110,
+    60,
+    60,
+    75,
+    100,
+    1200
+   ]
+  },
+  "story_evade_pillar": {
+   "file": "story_evade_pillar_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": false,
+   "milliseconds": [
+    100,
+    85,
+    75,
+    80,
+    90,
+    125
+   ]
+  },
+  "idle_unarmed": {
+   "file": "idle_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    170,
+    170,
+    170,
+    170,
+    170,
+    170
+   ]
+  },
+  "move_unarmed": {
+   "file": "move_unarmed_v14.png",
+   "columns": 6,
+   "frames": 6,
+   "fps": 10,
+   "loop": true,
+   "milliseconds": [
+    110,
+    110,
+    110,
+    110,
+    110,
+    110
+   ]
+  },
+  "v08_a": {
+   "file": "v08_a.png",
+   "columns": 8,
+   "frames": 16,
+   "fps": 11.27,
+   "loop": false,
+   "milliseconds": [
+    95,
+    85,
+    85,
+    120,
+    85,
+    70,
+    60,
+    60,
+    45,
+    50,
+    65,
+    85,
+    95,
+    100,
+    110,
+    210
+   ],
+   "note": "三叠王锋"
+  },
+  "v08_b": {
+   "file": "v08_b.png",
+   "columns": 8,
+   "frames": 16,
+   "fps": 11.27,
+   "loop": false,
+   "milliseconds": [
+    95,
+    85,
+    85,
+    120,
+    85,
+    70,
+    60,
+    60,
+    45,
+    50,
+    65,
+    85,
+    95,
+    100,
+    110,
+    210
+   ],
+   "note": "玄鸟穿云"
+  },
+  "v08_c": {
+   "file": "v08_c.png",
+   "columns": 8,
+   "frames": 16,
+   "fps": 11.27,
+   "loop": false,
+   "milliseconds": [
+    95,
+    85,
+    85,
+    120,
+    85,
+    70,
+    60,
+    60,
+    45,
+    50,
+    65,
+    85,
+    95,
+    100,
+    110,
+    210
+   ],
+   "note": "金阙挑月"
+  },
+  "v10_attack": {
+   "file": "v10_attack.png",
+   "columns": 4,
+   "frames": 8,
+   "fps": 10.0,
+   "loop": false,
+   "milliseconds": [
+    160,
+    130,
+    160,
+    100,
+    60,
+    85,
+    115,
+    230
+   ]
+  }
+ }
+}

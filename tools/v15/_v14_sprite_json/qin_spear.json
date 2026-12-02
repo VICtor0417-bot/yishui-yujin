@@ -1,0 +1,98 @@
+{
+  "id": "qin_spear",
+  "display_name": "秦军戟士",
+  "frame_size": [
+    288,
+    144
+  ],
+  "anchor": [
+    150,
+    126
+  ],
+  "scale": 1.55,
+  "head_height": 64,
+  "filter": "nearest",
+  "portrait": "res://assets/dialogue_portraits/执矛秦卒/2026-11-28_执矛秦卒_原设守门_v02.png",
+  "base": "qinwuyang",
+  "animations": {
+    "idle": {
+      "file": "idle.png",
+      "columns": 8,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "move": {
+      "file": "move.png",
+      "columns": 6,
+      "frames": 26,
+      "fps": 37.0,
+      "loop": true
+    },
+    "light": {
+      "file": "light.png",
+      "columns": 8,
+      "frames": 10,
+      "fps": 24,
+      "loop": false
+    },
+    "heavy": {
+      "file": "heavy.png",
+      "columns": 8,
+      "frames": 14,
+      "fps": 20,
+      "loop": false
+    },
+    "dash": {
+      "file": "dash.png",
+      "columns": 8,
+      "start": 4,
+      "frames": 4,
+      "fps": 14,
+      "loop": false
+    },
+    "guard": {
+      "file": "guard.png",
+      "columns": 6,
+      "frames": 6,
+      "fps": 15,
+      "loop": false
+    },
+    "jump": {
+      "file": "jump.png",
+      "columns": 8,
+      "frames": 14,
+      "fps": 20,
+      "loop": false
+    },
+    "skill": {
+      "file": "skill.png",
+      "columns": 8,
+      "frames": 16,
+      "fps": 24,
+      "loop": false
+    },
+    "hurt": {
+      "file": "hurt.png",
+      "columns": 6,
+      "frames": 6,
+      "fps": 18,
+      "loop": false
+    },
+    "story_fall": {
+      "file": "story_fall_v14.png",
+      "columns": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "milliseconds": [
+        110,
+        60,
+        50,
+        80,
+        100,
+        1100
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch1
+PROBE backdrop s01 t=1.90
+PROBE spawn jingke x=286 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s01 kind=player
+PROBE spawn elder x=770 onscreen=true fade=1.00 flash=0.00 t=1.90 bd=s01 kind=npc:npc_elder
+PROBE spawn child x=1085 onscreen=false fade=1.00 flash=0.00 t=1.90 bd=s01 kind=npc:npc_child
+PROBE spawn mother x=1206 onscreen=false fade=1.00 flash=0.00 t=1.90 bd=s01 kind=npc:npc_woman
+PROBE spawn farmer x=1424 onscreen=false fade=1.00 flash=0.00 t=1.90 bd=s01 kind=npc:npc_farmer
+PROBE spawn boatman x=1642 onscreen=false fade=1.00 flash=0.00 t=1.90 bd=s01 kind=npc:npc_boatman
+PROBE spawn dan x=2804 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:prince_dan
+PROBE spawn guest_a x=2925 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:white_guest_a
+PROBE spawn guest_b x=3022 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:white_guest_b
+PROBE spawn guest_c x=3118 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:white_guest_c
+PROBE spawn mourner_1 x=2901 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:npc_mourner
+PROBE spawn mourner_2 x=3094 onscreen=false fade=0.00 flash=0.00 t=15.08 bd=s01 kind=npc:npc_mourner_b
+PROBE spawn wuyang x=1593 onscreen=true fade=0.00 flash=0.00 t=26.30 bd=s01 kind=npc:qinwuyang
+PROBE jump wuyang dx=46 from=1593 to=1639 onscreen=true fade=0.00 flash=0.00 t=26.31 bd=s01 kind=npc:qinwuyang
+PROBE backdrop s02 t=33.42
+PROBE spawn gao x=1169 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:gao_jianli
+PROBE spawn zhu x=1112 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=prop:zhu
+PROBE spawn wine x=1303 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=prop:wine_jar
+PROBE spawn dan x=1361 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:prince_dan
+PROBE spawn guest_a x=1476 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:white_guest_a
+PROBE spawn guest_b x=1552 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:white_guest_b
+PROBE spawn guest_c x=1629 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:white_guest_c
+PROBE spawn mourner_1 x=1265 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:npc_mourner_b
+PROBE spawn mourner_2 x=1418 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:npc_mourner_b
+PROBE spawn mourner_3 x=1572 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:npc_mourner
+PROBE spawn mourner_4 x=1725 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:npc_old_woman
+PROBE spawn child x=1802 onscreen=false fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:npc_child
+PROBE spawn jingke x=554 onscreen=true fade=1.00 flash=0.00 t=33.42 bd=s02 kind=player
+PROBE spawn wuyang x=421 onscreen=true fade=1.00 flash=0.00 t=33.42 bd=s02 kind=npc:qinwuyang

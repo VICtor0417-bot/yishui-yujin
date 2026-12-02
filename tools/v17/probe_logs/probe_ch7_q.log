@@ -1,0 +1,62 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PROBE start ch7
+PROBE backdrop s13 t=1.91
+PROBE spawn pillar x=1377 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=prop:bronze_pillar
+PROBE spawn stuck x=1390 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=prop:dagger
+PROBE spawn king x=1732 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:qin_king
+PROBE spawn xiawuju x=2138 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:xia_wuju
+PROBE spawn g1 x=1085 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard
+PROBE spawn g3 x=1605 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_guard_b
+PROBE spawn n1 x=463 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_soldier
+PROBE spawn n2 x=311 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_soldier_b
+PROBE spawn n3 x=2392 onscreen=false fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:npc_qin_soldier
+PROBE spawn wuyang x=971 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=npc:qinwuyang
+PROBE spawn jingke x=1314 onscreen=true fade=1.00 flash=0.00 t=1.91 bd=s13 kind=player
+PROBE jump jingke dx=240 from=1619 to=1859 onscreen=true fade=0.00 flash=0.19 t=22.41 bd=s13 kind=player
+PROBE jump jingke dx=240 from=1859 to=2099 onscreen=true fade=0.00 flash=0.00 t=22.68 bd=s13 kind=player
+PROBE jump jingke dx=240 from=2099 to=2339 onscreen=true fade=0.00 flash=0.00 t=22.93 bd=s13 kind=player
+PROBE spawn _w100_0 x=329 onscreen=false fade=0.00 flash=0.00 t=23.47 bd=s13 kind=enemy:qin_sword
+PROBE spawn _w100_1 x=253 onscreen=false fade=0.00 flash=0.00 t=23.47 bd=s13 kind=enemy:qin_sword
+PROBE spawn _w100_2 x=2709 onscreen=true fade=0.00 flash=0.00 t=23.47 bd=s13 kind=enemy:qin_spear
+PROBE spawn _w101_0 x=329 onscreen=false fade=0.00 flash=0.00 t=28.53 bd=s13 kind=enemy:qin_spear
+PROBE spawn _w101_1 x=2709 onscreen=true fade=0.00 flash=0.00 t=28.53 bd=s13 kind=enemy:qin_sword
+PROBE spawn _w101_2 x=2718 onscreen=true fade=0.00 flash=0.00 t=28.53 bd=s13 kind=enemy:qin_crossbow
+PROBE spawn _w102_0 x=323 onscreen=false fade=0.00 flash=0.00 t=30.94 bd=s13 kind=enemy:qin_sword
+PROBE spawn _w102_1 x=2716 onscreen=true fade=0.00 flash=0.00 t=30.94 bd=s13 kind=enemy:qin_spear
+PROBE jump xiawuju dx=-558 from=2138 to=1580 onscreen=false fade=1.00 flash=0.00 t=36.78 bd=s13 kind=npc:xia_wuju
+PROBE jump jingke dx=-1313 from=2449 to=1136 onscreen=true fade=1.00 flash=0.00 t=36.78 bd=s13 kind=player
+PROBE spawn bag x=1123 onscreen=true fade=0.00 flash=0.00 t=52.47 bd=s13 kind=prop:medicine_bag
+PROBE backdrop palace_gate t=58.07
+PROBE spawn jingke x=2914 onscreen=true fade=1.00 flash=0.00 t=58.07 bd=palace_gate kind=player
+PROBE jump jingke dx=-841 from=3135 to=2294 onscreen=false fade=0.00 flash=0.00 t=60.71 bd=palace_gate kind=player
+PROBE spawn _w100_0 x=1095 onscreen=false fade=0.00 flash=0.00 t=65.43 bd=palace_gate kind=enemy:qin_crossbow
+PROBE spawn _w100_1 x=1019 onscreen=false fade=0.00 flash=0.00 t=65.43 bd=palace_gate kind=enemy:qin_crossbow
+PROBE spawn _w100_2 x=3137 onscreen=false fade=0.00 flash=0.00 t=65.43 bd=palace_gate kind=enemy:qin_sword
+PROBE spawn _w101_0 x=1095 onscreen=false fade=0.00 flash=0.00 t=67.94 bd=palace_gate kind=enemy:qin_spear
+PROBE spawn _w101_1 x=3077 onscreen=false fade=0.00 flash=0.00 t=67.94 bd=palace_gate kind=enemy:qin_sword
+PROBE jump jingke dx=-377 from=2609 to=2232 onscreen=true fade=0.00 flash=0.00 t=70.77 bd=palace_gate kind=player
+PROBE spawn _w100_0 x=289 onscreen=false fade=0.00 flash=0.00 t=70.77 bd=palace_gate kind=enemy:qin_spear
+PROBE spawn _w100_1 x=213 onscreen=false fade=0.00 flash=0.00 t=70.77 bd=palace_gate kind=enemy:qin_spear
+PROBE jump _w100_2 dx=-2531 from=2673 to=143 onscreen=false fade=0.00 flash=0.00 t=70.77 bd=palace_gate kind=enemy:qin_sword
+PROBE spawn _w101_0 x=2782 onscreen=false fade=0.00 flash=0.00 t=74.47 bd=palace_gate kind=enemy:qin_sword
+PROBE spawn _w101_1 x=2858 onscreen=false fade=0.00 flash=0.00 t=74.47 bd=palace_gate kind=enemy:qin_sword
+PROBE spawn _w101_2 x=2928 onscreen=false fade=0.00 flash=0.00 t=74.47 bd=palace_gate kind=enemy:qin_crossbow
+PROBE backdrop qin_city t=76.82
+PROBE spawn jingke x=372 onscreen=true fade=1.00 flash=0.00 t=76.82 bd=qin_city kind=player
+PROBE spawn woman x=1023 onscreen=true fade=1.00 flash=0.00 t=76.82 bd=qin_city kind=npc:npc_woman
+PROBE spawn merchant x=1169 onscreen=true fade=1.00 flash=0.00 t=76.82 bd=qin_city kind=npc:npc_merchant
+PROBE jump jingke dx=561 from=788 to=1349 onscreen=false fade=0.00 flash=0.00 t=92.31 bd=qin_city kind=player
+PROBE spawn _w100_0 x=2453 onscreen=false fade=0.00 flash=0.00 t=93.07 bd=qin_city kind=enemy:qin_sword
+PROBE spawn _w100_1 x=2542 onscreen=false fade=0.00 flash=0.00 t=93.07 bd=qin_city kind=enemy:qin_sword
+PROBE spawn _w100_2 x=494 onscreen=false fade=0.00 flash=0.00 t=93.07 bd=qin_city kind=enemy:qin_spear
+PROBE spawn _w101_0 x=2819 onscreen=false fade=0.00 flash=0.00 t=98.56 bd=qin_city kind=enemy:qin_crossbow
+PROBE spawn _w101_1 x=2895 onscreen=false fade=0.00 flash=0.00 t=98.56 bd=qin_city kind=enemy:qin_crossbow
+PROBE spawn _w101_2 x=474 onscreen=false fade=0.00 flash=0.00 t=98.56 bd=qin_city kind=enemy:qin_sword
+PROBE spawn _w102_0 x=2940 onscreen=false fade=0.00 flash=0.00 t=106.09 bd=qin_city kind=enemy:qin_spear
+PROBE spawn _w102_1 x=3018 onscreen=false fade=0.00 flash=0.00 t=106.09 bd=qin_city kind=enemy:qin_spear
+PROBE spawn _w102_2 x=474 onscreen=false fade=0.00 flash=0.00 t=106.09 bd=qin_city kind=enemy:qin_sword
+PROBE spawn _w102_3 x=398 onscreen=false fade=0.00 flash=0.00 t=106.09 bd=qin_city kind=enemy:qin_crossbow
+PROBE jump jingke dx=-215 from=2410 to=2195 onscreen=true fade=1.00 flash=0.00 t=116.50 bd=qin_city kind=player
+PROBE spawn captain x=3204 onscreen=false fade=1.00 flash=0.00 t=116.50 bd=qin_city kind=enemy:qin_captain
+PROBE end (duration)

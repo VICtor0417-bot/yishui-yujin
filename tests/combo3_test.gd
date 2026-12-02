@@ -32,7 +32,7 @@ func run() -> void:
    if p.light_step==2: saw_second=true
   await physics_frame
  check(stages.has(1) and stages.has(2) and stages.has(3),"three fast clicks produce three attack stages")
- check(saw_second and first_time<.20,"second hit cancels first recovery early")
+ check(saw_second and first_time>=.28 and first_time<.40,"second hit respects cadence and cancels late recovery")
  check(a.enemy.hits==3 and a.enemy.total_damage==33,"three distinct attacks hit exactly once each")
  check(p.queued_attack==null and p.pending_strikes.is_empty(),"no fourth phantom attack")
  for i in range(40): await physics_frame
@@ -43,7 +43,7 @@ func run() -> void:
  p.frozen=0
  p.start_attack(load("res://resources/Heavy.tres"))
  check(p.light_step==0 and p.attack.damage==16,"heavy stays separate")
- check(load("res://resources/Thrust.tres").windup==.34,"faster enemy thrust")
+ check(load("res://resources/Thrust.tres").windup==.72,"readable enemy thrust windup")
  a.queue_free()
  await process_frame
  print("RESULT failures=",failures)
