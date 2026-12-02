@@ -353,6 +353,16 @@ const engine = new Engine(GODOT_CONFIG);
     window.addEventListener('error', function(e){ add('ERR ' + (e.message||'').slice(0,80)); });
     add('UA ' + navigator.userAgent.slice(0,70));
     add('AudioCtx=' + (typeof window.AudioContext) + ' webkit=' + (typeof window.webkitAudioContext));
+    var ACproto = (window.AudioContext || window.webkitAudioContext || {}).prototype || {};
+    add('AudioWorklet=' + (typeof AudioWorkletNode !== 'undefined') + ' addModule=' + ('audioWorklet' in ACproto) + ' isolated=' + (window.crossOriginIsolated === true));
+    try {
+      var ac0 = new (window.AudioContext || window.webkitAudioContext)();
+      if (ac0.audioWorklet) {
+        ac0.audioWorklet.addModule('index.audio.worklet.js').then(function(){ add('worklet load OK'); }).catch(function(e){ add('worklet load ERR ' + (e && e.message ? e.message : e)); });
+      } else {
+        add('no audioWorklet on ctx');
+      }
+    } catch(e) { add('worklet test ERR ' + e); }
     function status(){
       var list = window.__audioCtxs || [];
       var states = [];
