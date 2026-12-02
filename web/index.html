@@ -93,61 +93,63 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	<style>
-#tap-hint{position:fixed;left:0;right:0;bottom:6%;text-align:center;color:#fff;opacity:.55;font:14px/1.6 "Noto Sans SC",sans-serif;pointer-events:none;z-index:9999}
-#rotate-hint{display:none;position:fixed;inset:0;background:#0b0b0b;color:#e8ddc8;z-index:99999;align-items:center;justify-content:center;font:16px/1.8 "Noto Sans SC",sans-serif;flex-direction:column;gap:12px}
-</style>
-<script id="mobile-touch-fix">
-(function(){
-  var rotate=document.createElement('div');
-  rotate.id='rotate-hint';
-  rotate.innerHTML='<div style="font-size:42px">\u21bb</div><div>\u8bf7\u6a2a\u5c4f\u6e38\u73a9</div>';
-  document.body.appendChild(rotate);
-  var hint=document.createElement('div');
-  hint.id='tap-hint'; hint.textContent='\u89e6\u6478\u5c4f\u5e55\u5f00\u59cb\uff08\u9996\u6b21\u70b9\u51fb\u4f1a\u8fdb\u5165\u5168\u5c4f\uff09';
-  document.body.appendChild(hint);
-  function upd(){
-    var portrait=window.innerHeight>window.innerWidth;
-    rotate.style.display=portrait?'flex':'none';
-  }
-  window.addEventListener('resize',upd); upd();
-  document.addEventListener('pointerdown',function once(){
-    document.removeEventListener('pointerdown',once);
-    hint.style.display='none';
-    try{ var el=document.documentElement; if(el.requestFullscreen) el.requestFullscreen().catch(function(){}); }catch(e){}
-    try{ if(screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); }catch(e){}
-  },{once:true,capture:true});
-})();
-</script>
-<script id="audio-unlock">
+	<script id="audio-unlock">
 (function(){
   window.__audioCtxs = window.__audioCtxs || [];
-  var Orig = window.AudioContext || window.webkitAudioContext;
-  if (Orig && !Orig.__captured) {
+  window.__audioLogs = window.__audioLogs || [];
+  function log(m){ window.__audioLogs.push(m); try{ console.log('[audio]', m); }catch(e){} }
+  function capture(Orig){
+    if (!Orig || Orig.__captured) return Orig;
     function Captured(){
-      var ctx = new Orig(...arguments);
+      var ctx;
+      try { ctx = new Orig(...arguments); } catch(e) { log('new ctx ERR ' + e); throw e; }
       try { window.__audioCtxs.push(ctx); } catch(e){}
+      try {
+        ctx.addEventListener('statechange', function(){ log('ctx state -> ' + ctx.state); });
+      } catch(e){}
       return ctx;
     }
     Captured.prototype = Orig.prototype;
     Captured.__captured = true;
-    Orig.__captured = true;
-    window.AudioContext = Captured;
-    window.webkitAudioContext = Captured;
+    return Captured;
   }
+  try {
+    if (window.AudioContext) window.AudioContext = capture(window.AudioContext);
+    if (window.webkitAudioContext) window.webkitAudioContext = capture(window.webkitAudioContext);
+    log('AudioContext=' + (typeof window.AudioContext) + ' webkit=' + (typeof window.webkitAudioContext));
+  } catch(e) { log('patch ERR ' + e); }
   function unlock(){
     var list = window.__audioCtxs || [];
     for (var i=0;i<list.length;i++){
-      try { if (list[i].state !== 'running') list[i].resume(); } catch(e){}
+      try { if (list[i].state !== 'running') list[i].resume().then(function(){log('resume ok');}).catch(function(e){log('resume ERR ' + e);}); } catch(e){ log('resume throw ' + e); }
     }
   }
   window.__unlockAudio = unlock;
   ['touchstart','touchend','touchmove','pointerdown','pointerup','mousedown','click','keydown'].forEach(function(ev){
     document.addEventListener(ev, unlock, {capture:true, passive:true});
   });
-  setInterval(unlock, 1200);
+  setInterval(unlock, 1500);
 })();
 </script>
+<script id="sw-cleanup">
+(function(){
+  if (!('serviceWorker' in navigator)) return;
+  try {
+    navigator.serviceWorker.getRegistrations().then(function(rs){
+      return Promise.all(rs.map(function(r){ try { return r.unregister(); } catch(e){ return null; } }));
+    }).then(function(){
+      if (navigator.serviceWorker.controller && !sessionStorage.getItem('sw-cleared-v5')) {
+        sessionStorage.setItem('sw-cleared-v5','1');
+        location.reload();
+      }
+    }).catch(function(){});
+  } catch(e){}
+})();
+</script>
+<style>
+#tap-hint{position:fixed;left:0;right:0;bottom:6%;text-align:center;color:#fff;opacity:.55;font:14px/1.6 "Noto Sans SC",sans-serif;pointer-events:none;z-index:9999}
+#rotate-hint{display:none;position:fixed;inset:0;background:#0b0b0b;color:#e8ddc8;z-index:99999;align-items:center;justify-content:center;font:16px/1.8 "Noto Sans SC",sans-serif;flex-direction:column;gap:12px}
+</style>
 </head>
 	<body>
 		<canvas id="canvas">
@@ -284,30 +286,129 @@ const engine = new Engine(GODOT_CONFIG);
 	}
 }());
 		</script>
-	<div id="sound-enable" style="display:none;position:fixed;right:14px;bottom:14px;z-index:99999;background:rgba(18,18,18,.9);border:1px solid #e9dfc8;border-radius:24px;color:#e9dfc8;font-family:'Noto Sans SC',sans-serif;font-size:14px;padding:10px 16px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.5)">🔊 点击开启声音</div>
+	<script id="mobile-touch-fix">
+(function(){
+  function init(){
+    var rotate=document.createElement('div');
+    rotate.id='rotate-hint';
+    rotate.innerHTML='<div style="font-size:42px">\u21bb</div><div>\u8bf7\u6a2a\u5c4f\u6e38\u73a9</div>';
+    document.body.appendChild(rotate);
+    var hint=document.createElement('div');
+    hint.id='tap-hint'; hint.textContent='\u89e6\u6478\u5c4f\u5e55\u5f00\u59cb\uff08\u9996\u6b21\u70b9\u51fb\u4f1a\u8fdb\u5165\u5168\u5c4f\uff09';
+    document.body.appendChild(hint);
+    function upd(){
+      var portrait=window.innerHeight>window.innerWidth;
+      rotate.style.display=portrait?'flex':'none';
+    }
+    window.addEventListener('resize',upd); upd();
+    document.addEventListener('pointerdown',function once(){
+      document.removeEventListener('pointerdown',once);
+      hint.style.display='none';
+      try{ var el=document.documentElement; if(el.requestFullscreen) el.requestFullscreen().catch(function(){}); }catch(e){}
+      try{ if(screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); }catch(e){}
+    },{once:true,capture:true});
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
 <script id="sound-enable-js">
 (function(){
-  var btn=document.createElement('div');
-  btn.id='sound-enable';
-  btn.textContent='🔊 点击开启声音';
-  btn.style.cssText='display:none;position:fixed;right:14px;bottom:14px;z-index:99999;background:rgba(18,18,18,.9);border:1px solid #e9dfc8;border-radius:24px;color:#e9dfc8;font-family:\'Noto Sans SC\',sans-serif;font-size:14px;padding:10px 16px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.5)';
-  document.body.appendChild(btn);
-  function unlock(){
-    var list=window.__audioCtxs||[];
-    for(var i=0;i<list.length;i++){ try{ if(list[i].state!=='running') list[i].resume(); }catch(e){} }
+  function init(){
+    var btn=document.createElement('div');
+    btn.id='sound-enable';
+    btn.textContent='\ud83d\udd0a \u70b9\u51fb\u5f00\u542f\u58f0\u97f3';
+    btn.style.cssText='display:none;position:fixed;right:14px;bottom:14px;z-index:99999;background:rgba(18,18,18,.9);border:1px solid #e9dfc8;border-radius:24px;color:#e9dfc8;font-family:sans-serif;font-size:14px;padding:10px 16px;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.5)';
+    document.body.appendChild(btn);
+    function unlock(){
+      var list=window.__audioCtxs||[];
+      for(var i=0;i<list.length;i++){ try{ if(list[i].state!=='running') list[i].resume(); }catch(e){} }
+    }
+    function allRunning(){
+      var list=window.__audioCtxs||[];
+      if(!list.length) return false;
+      for(var i=0;i<list.length;i++){ if(list[i].state!=='running') return false; }
+      return true;
+    }
+    btn.addEventListener('click',function(e){ e.stopPropagation(); unlock(); btn.style.display='none'; },{capture:true});
+    setInterval(function(){
+      if(allRunning()){ btn.style.display='none'; return; }
+      var list=window.__audioCtxs||[];
+      btn.style.display = list.length>0 ? 'block' : 'none';
+    },800);
   }
-  function allRunning(){
-    var list=window.__audioCtxs||[];
-    if(!list.length) return false;
-    for(var i=0;i<list.length;i++){ if(list[i].state!=='running') return false; }
-    return true;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+<script id="audio-debug">
+(function(){
+  if (location.search.indexOf('audio=1') < 0) return;
+  function init(){
+    var box=document.createElement('div');
+    box.style.cssText='position:fixed;left:8px;top:8px;z-index:100000;max-width:92vw;background:rgba(0,0,0,.88);border:1px solid #e9dfc8;border-radius:8px;color:#e9dfc8;font:12px/1.5 monospace;padding:8px 10px;white-space:pre-wrap;pointer-events:none';
+    document.body.appendChild(box);
+    var logs=[];
+    function add(m){ logs.push(m); if(logs.length>14) logs.shift(); box.textContent=logs.join('\n'); }
+    window.addEventListener('error', function(e){ add('ERR ' + (e.message||'').slice(0,80)); });
+    add('UA ' + navigator.userAgent.slice(0,70));
+    add('AudioCtx=' + (typeof window.AudioContext) + ' webkit=' + (typeof window.webkitAudioContext));
+    function status(){
+      var list = window.__audioCtxs || [];
+      var states = [];
+      for (var i=0;i<list.length;i++) states.push(list[i].state);
+      add('ctxs=' + list.length + ' [' + states.join(',') + ']');
+    }
+    status(); setInterval(status, 1200);
+
+    function mkBtn(text, bottom, fn){
+      var b=document.createElement('div');
+      b.textContent=text;
+      b.style.cssText='position:fixed;left:8px;bottom:'+bottom+'px;z-index:100001;background:#2a2418;border:1px solid #e9dfc8;border-radius:20px;color:#e9dfc8;font:14px sans-serif;padding:10px 16px;cursor:pointer';
+      b.addEventListener('click', function(e){ e.stopPropagation(); fn(); }, {capture:true});
+      document.body.appendChild(b);
+      return b;
+    }
+    mkBtn('\u6d4b\u8bd5 WebAudio \u6ef4\u58f0', 64, function(){
+      try {
+        var Orig = window.AudioContext || window.webkitAudioContext;
+        if (!Orig) { add('no AudioContext'); return; }
+        var c = new Orig();
+        add('new ctx ' + c.state);
+        var p = c.resume();
+        if (p && p.then) p.then(function(){ add('resume -> ' + c.state); }).catch(function(e){ add('resume ERR ' + e); });
+        var o = c.createOscillator();
+        o.frequency.value = 880;
+        o.connect(c.destination);
+        o.start();
+        o.stop(c.currentTime + 0.6);
+        add('osc 880Hz started');
+      } catch(e) { add('webAudio ERR ' + e); }
+    });
+    mkBtn('\u6d4b\u8bd5 HTMLAudio \u6ef4\u58f0', 8, function(){
+      try {
+        var sr = 8000, dur = 0.5, n = Math.floor(sr*dur);
+        var buf = new ArrayBuffer(44 + n*2);
+        var dv = new DataView(buf);
+        function ws(o, s){ for (var i=0;i<s.length;i++) dv.setUint8(o+i, s.charCodeAt(i)); }
+        ws(0,'RIFF'); dv.setUint32(4,36+n*2,true); ws(8,'WAVE'); ws(12,'fmt ');
+        dv.setUint32(16,16,true); dv.setUint16(20,1,true); dv.setUint16(22,1,true);
+        dv.setUint32(24,sr,true); dv.setUint32(28,sr*2,true); dv.setUint16(32,2,true); dv.setUint16(34,16,true);
+        ws(36,'data'); dv.setUint32(40,n*2,true);
+        for (var i=0;i<n;i++) dv.setInt16(44+i*2, Math.sin(i/sr*2*Math.PI*880)*12000, true);
+        var bytes = new Uint8Array(buf), bin='';
+        for (var i=0;i<bytes.length;i++) bin += String.fromCharCode(bytes[i]);
+        var url = 'data:audio/wav;base64,' + btoa(bin);
+        var a = new Audio(url);
+        a.volume = 1.0;
+        var pr = a.play();
+        if (pr && pr.then) pr.then(function(){ add('html audio playing'); }).catch(function(e){ add('html play ERR ' + e); });
+      } catch(e) { add('html ERR ' + e); }
+    });
+    add('\u70b9\u4e24\u4e2a\u6d4b\u8bd5\u6309\u94ae\uff0c\u770b\u80fd\u4e0d\u80fd\u542c\u5230\u6ef4\u58f0');
   }
-  btn.addEventListener('click',function(e){ e.stopPropagation(); unlock(); btn.style.display='none'; },{capture:true});
-  setInterval(function(){
-    if(allRunning()){ btn.style.display='none'; return; }
-    var list=window.__audioCtxs||[];
-    btn.style.display = list.length>0 ? 'block' : 'none';
-  },800);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 })();
 </script>
 </body>
