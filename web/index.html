@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+		<title>荆轲：易水余烬</title>
+		<style>
+html, body, #canvas {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+body {
+	color: white;
+	background-color: black;
+	overflow: hidden;
+	touch-action: none;
+}
+
+#canvas {
+	display: block;
+}
+
+#canvas:focus {
+	outline: none;
+}
+
+#status, #status-splash, #status-progress {
+	position: absolute;
+	left: 0;
+	right: 0;
+}
+
+#status, #status-splash {
+	top: 0;
+	bottom: 0;
+}
+
+#status {
+	background-color: #090808;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	visibility: hidden;
+}
+
+#status-splash {
+	max-height: 100%;
+	max-width: 100%;
+	margin: auto;
+}
+
+#status-splash.show-image--false {
+	display: none;
+}
+
+#status-splash.fullsize--true {
+	height: 100%;
+	width: 100%;
+	object-fit: contain;
+}
+
+#status-splash.use-filter--false {
+	image-rendering: pixelated;
+}
+
+#status-progress, #status-notice {
+	display: none;
+}
+
+#status-progress {
+	bottom: 10%;
+	width: 50%;
+	margin: 0 auto;
+}
+
+#status-notice {
+	background-color: #5b3943;
+	border-radius: 0.5rem;
+	border: 1px solid #9b3943;
+	color: #e0e0e0;
+	font-family: 'Noto Sans', 'Droid Sans', Arial, sans-serif;
+	line-height: 1.3;
+	margin: 0 2rem;
+	overflow: hidden;
+	padding: 1rem;
+	text-align: center;
+	z-index: 1;
+}
+		</style>
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+	<style>
+#tap-hint{position:fixed;left:0;right:0;bottom:6%;text-align:center;color:#fff;opacity:.55;font:14px/1.6 "Noto Sans SC",sans-serif;pointer-events:none;z-index:9999}
+#rotate-hint{display:none;position:fixed;inset:0;background:#0b0b0b;color:#e8ddc8;z-index:99999;align-items:center;justify-content:center;font:16px/1.8 "Noto Sans SC",sans-serif;flex-direction:column;gap:12px}
+</style>
+<script id="mobile-touch-fix">
+(function(){
+  var rotate=document.createElement('div');
+  rotate.id='rotate-hint';
+  rotate.innerHTML='<div style="font-size:42px">\u21bb</div><div>\u8bf7\u6a2a\u5c4f\u6e38\u73a9</div>';
+  document.body.appendChild(rotate);
+  var hint=document.createElement('div');
+  hint.id='tap-hint'; hint.textContent='\u89e6\u6478\u5c4f\u5e55\u5f00\u59cb\uff08\u9996\u6b21\u70b9\u51fb\u4f1a\u8fdb\u5165\u5168\u5c4f\uff09';
+  document.body.appendChild(hint);
+  function upd(){
+    var portrait=window.innerHeight>window.innerWidth;
+    rotate.style.display=portrait?'flex':'none';
+  }
+  window.addEventListener('resize',upd); upd();
+  document.addEventListener('pointerdown',function once(){
+    document.removeEventListener('pointerdown',once);
+    hint.style.display='none';
+    try{ var el=document.documentElement; if(el.requestFullscreen) el.requestFullscreen().catch(function(){}); }catch(e){}
+    try{ if(screen.orientation && screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); }catch(e){}
+  },{once:true,capture:true});
+})();
+</script>
+<script id="audio-unlock">
+(function(){
+  window.__audioCtxs = window.__audioCtxs || [];
+  var Orig = window.AudioContext || window.webkitAudioContext;
+  if (Orig && !Orig.__captured) {
+    function Captured(){
+      var ctx = new Orig(...arguments);
+      try { window.__audioCtxs.push(ctx); } catch(e){}
+      return ctx;
+    }
+    Captured.prototype = Orig.prototype;
+    Captured.__captured = true;
+    Orig.__captured = true;
+    window.AudioContext = Captured;
+    window.webkitAudioContext = Captured;
+  }
+  function unlock(){
+    var list = window.__audioCtxs || [];
+    for (var i=0;i<list.length;i++){
+      try { if (list[i].state !== 'running') list[i].resume(); } catch(e){}
+    }
+  }
+  window.__unlockAudio = unlock;
+  ['touchstart','touchend','touchmove','pointerdown','pointerup','mousedown','click','keydown'].forEach(function(ev){
+    document.addEventListener(ev, unlock, {capture:true, passive:true});
+  });
+  setInterval(unlock, 1200);
+})();
+</script>
+</head>
+	<body>
+		<canvas id="canvas">
+			Your browser does not support the canvas tag.
+		</canvas>
+		<div id="always-load-note" style="position:fixed;left:0;right:0;top:32%;z-index:99999;text-align:center;pointer-events:none;font-family:'Noto Sans SC','Microsoft YaHei',sans-serif;">
+			<div style="color:#e9dfc8;font-size:clamp(26px,4.2vw,46px);letter-spacing:.14em;text-shadow:0 2px 14px rgba(0,0,0,.85);">正在加载，请耐心等待</div>
+			<div style="margin-top:16px;color:#b9ab90;font-size:clamp(13px,1.7vw,19px);letter-spacing:.10em;opacity:.9;">首次进入需下载约 186MB，请保持页面开启</div>
+		</div>
+		<script id="always-load-note-hide">
+		(function(){
+			var note=document.getElementById('always-load-note');
+			var t=setInterval(function(){
+				if(!document.getElementById('status')){ if(note){note.style.display='none';} clearInterval(t); }
+			},200);
+			setTimeout(function(){ if(note){note.style.display='none';} }, 180000);
+		})();
+		</script>
+
+
+		<noscript>
+			Your browser does not support JavaScript.
+		</noscript>
+
+		<div id="status">
+			<img id="status-splash" class="show-image--false fullsize--true use-filter--true" src="index.png" alt="">
+			<progress id="status-progress"></progress>
+			<div id="status-notice"></div>
+		</div>
+
+		<script id="pck-sw">
+(function(){
+  if (!('serviceWorker' in navigator)) return;
+  navigator.serviceWorker.register('sw.js', {scope:'./'}).catch(function(){});
+  if (!navigator.serviceWorker.controller) {
+    navigator.serviceWorker.ready.then(function(){
+      if (!sessionStorage.getItem('pck-sw-reloaded')) {
+        sessionStorage.setItem('pck-sw-reloaded','1');
+        location.reload();
+      }
+    });
+  }
+})();
+</script>
+<script src="index.js"></script>
+		<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":155836564,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+
+(function () {
+	const statusOverlay = document.getElementById('status');
+	const statusProgress = document.getElementById('status-progress');
+	const statusNotice = document.getElementById('status-notice');
+
+	let initializing = true;
+	let statusMode = '';
+
+	function setStatusMode(mode) {
+		if (statusMode === mode || !initializing) {
+			return;
+		}
+		if (mode === 'hidden') {
+			statusOverlay.remove();
+			initializing = false;
+			return;
+		}
+		statusOverlay.style.visibility = 'visible';
+		statusProgress.style.display = mode === 'progress' ? 'block' : 'none';
+		statusNotice.style.display = mode === 'notice' ? 'block' : 'none';
+		statusMode = mode;
+	}
+
+	function setStatusNotice(text) {
+		while (statusNotice.lastChild) {
+			statusNotice.removeChild(statusNotice.lastChild);
+		}
+		const lines = text.split('\n');
+		lines.forEach((line) => {
+			statusNotice.appendChild(document.createTextNode(line));
+			statusNotice.appendChild(document.createElement('br'));
+		});
+	}
+
+	function displayFailureNotice(err) {
+		console.error(err);
+		if (err instanceof Error) {
+			setStatusNotice(err.message);
+		} else if (typeof err === 'string') {
+			setStatusNotice(err);
+		} else {
+			setStatusNotice('An unknown error occurred.');
+		}
+		setStatusMode('notice');
+		initializing = false;
+	}
+
+	const missing = Engine.getMissingFeatures({
+		threads: GODOT_THREADS_ENABLED,
+	});
+
+	if (missing.length !== 0) {
+		if (GODOT_CONFIG['serviceWorker'] && GODOT_CONFIG['ensureCrossOriginIsolationHeaders'] && 'serviceWorker' in navigator) {
+			let serviceWorkerRegistrationPromise;
+			try {
+				serviceWorkerRegistrationPromise = navigator.serviceWorker.getRegistration();
+			} catch (err) {
+				serviceWorkerRegistrationPromise = Promise.reject(new Error('Service worker registration failed.'));
+			}
+			// There's a chance that installing the service worker would fix the issue
+			Promise.race([
+				serviceWorkerRegistrationPromise.then((registration) => {
+					if (registration != null) {
+						return Promise.reject(new Error('Service worker already exists.'));
+					}
+					return registration;
+				}).then(() => engine.installServiceWorker()),
+				// For some reason, `getRegistration()` can stall
+				new Promise((resolve) => {
+					setTimeout(() => resolve(), 2000);
+				}),
+			]).then(() => {
+				// Reload if there was no error.
+				window.location.reload();
+			}).catch((err) => {
+				console.error('Error while registering service worker:', err);
+			});
+		} else {
+			// Display the message as usual
+			const missingMsg = 'Error\nThe following features required to run Godot projects on the Web are missing:\n';
+			displayFailureNotice(missingMsg + missing.join('\n'));
+		}
+	} else {
+		setStatusMode('progress');
+		engine.startGame({
+			'onProgress': function (current, total) {
+				if (current > 0 && total > 0) {
+					statusProgress.value = current;
+					statusProgress.max = total;
+				} else {
+					statusProgress.removeAttribute('value');
+					statusProgress.removeAttribute('max');
+				}
+			},
+		}).then(() => {
+			setStatusMode('hidden');
+		}, displayFailureNotice);
+	}
+}());
+		</script>
+	</body>
+</html>
+
